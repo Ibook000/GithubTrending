@@ -1,0 +1,2133 @@
+{
+  "schema_version": "1.0",
+  "site": {
+    "name": "GitHub 趋势雷达",
+    "url": "https://Ibook000.github.io/GithubTrending"
+  },
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T17:41:44.351407+08:00",
+  "source": "https://github.com/trending",
+  "periods": {
+    "daily": [
+      {
+        "title": "elementalsouls/Claude-BugHunter",
+        "url": "https://github.com/elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "stars": "27,740",
+        "forks": "2,885",
+        "author": "elementalsouls",
+        "summary": "elementalsouls/Claude-BugHunter是一个Claude Code技能库，专为Bug狩猎和外部红队工作而设计，提供85项技能、16个斜杠命令以及681种针对24个核心漏洞类别的报告模式，并涵盖企业身份与基础设施攻击矩阵。",
+        "rank": 1,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "stars": "329,379",
+        "forks": "29,321",
+        "author": "obra",
+        "summary": "这是一个面向智能体开发的技能框架与软件开发方法论，强调实用性和可落地性。",
+        "rank": 2,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "HKUDS/CLI-Anything",
+        "url": "https://github.com/HKUDS/CLI-Anything",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "language": "Python",
+        "stars": "67,775",
+        "forks": "6,275",
+        "author": "HKUDS",
+        "summary": "HKUDS/CLI-Anything 是一个命令行工具，旨在让任意软件都能实现类原生的代理功能。",
+        "rank": 3,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "jingyaogong/minimind",
+        "url": "https://github.com/jingyaogong/minimind",
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "language": "Python",
+        "stars": "72,696",
+        "forks": "9,565",
+        "author": "jingyaogong",
+        "summary": "该项目提供从零开始在约两小时内训练 64M 参数大语言模型的完整代码与流程。",
+        "rank": 4,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "cursor/plugins",
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars": "20,251",
+        "forks": "2,340",
+        "author": "cursor",
+        "summary": "该项目定义了 Cursor 编辑器的插件规范，并提供了官方插件实现。",
+        "rank": 5,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+        "language": "TypeScript",
+        "stars": "212,538",
+        "forks": "11,260",
+        "author": "firecrawl",
+        "summary": "Firecrawl 是一个通过统一 API 提供搜索、网页抓取和访问 550 多个数据提供商功能的知识基础设施，用于支持 AI 智能体。",
+        "rank": 6,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "nginx/nginx",
+        "url": "https://github.com/nginx/nginx",
+        "description": "The official NGINX Open Source repository.",
+        "language": "C",
+        "stars": "33,800",
+        "forks": "8,557",
+        "author": "nginx",
+        "summary": "这是 NGINX 开源 Web 服务器和反向代理软件的官方代码仓库。",
+        "rank": 7,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "openvinotoolkit/openvino",
+        "url": "https://github.com/openvinotoolkit/openvino",
+        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "language": "C++",
+        "stars": "13,076",
+        "forks": "3,893",
+        "author": "openvinotoolkit",
+        "summary": "OpenVINO 是一个开源工具包，用于优化和部署 AI 推理模型。",
+        "rank": 8,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "cathrynlavery/diagram-design",
+        "url": "https://github.com/cathrynlavery/diagram-design",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "language": "HTML",
+        "stars": "75,133",
+        "forks": "5,134",
+        "author": "cathrynlavery",
+        "summary": "该项目为 Claude Code、Codex、GitHub Copilot 等 AI 编程工具提供编辑图表设计，支持 52 种图表类型，基于自包含的 HTML 与 SVG 实现，不含阴影效果，也不依赖 Mermaid。",
+        "rank": 9,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "language": "Python",
+        "stars": "77,046",
+        "forks": "6,905",
+        "author": "mvanhorn",
+        "summary": "mvanhorn/last30days-skill 是一个 AI Agent Skill，旨在通过 Reddit、X、YouTube、HN、Polymarket 以及互联网等渠道对任意话题进行检索并生成基于事实的摘要。",
+        "rank": 10,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily",
+          "weekly"
+        ]
+      }
+    ],
+    "weekly": [
+      {
+        "title": "backnotprop/plannotator",
+        "url": "https://github.com/backnotprop/plannotator",
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+        "language": "TypeScript",
+        "stars": "15,613",
+        "forks": "1,489",
+        "author": "backnotprop",
+        "summary": "该项目提供一个工作区，让团队能够集中管理、批注、审查代码并一键向代理人发送反馈。",
+        "rank": 1,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly",
+          "monthly"
+        ]
+      },
+      {
+        "title": "google-labs-code/stitch-skills",
+        "url": "https://github.com/google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "stars": "14,013",
+        "forks": "1,731",
+        "author": "google-labs-code",
+        "summary": "该项目提供遵循开放标准的 Agent Skills 库，旨在与 Stitch MCP 服务器配合使用，并兼容 Gemini CLI、Claude Code 等主流编码代理。",
+        "rank": 2,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "GoogleChrome/modern-web-guidance-src",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+        "description": "Keep your coding agent up to date with the latest web best practices",
+        "language": "TypeScript",
+        "stars": "11,671",
+        "forks": "854",
+        "author": "GoogleChrome",
+        "summary": "该项目旨在帮助编程代理及时掌握最新的网络开发最佳实践。",
+        "rank": 3,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "n8n-io/nod",
+        "url": "https://github.com/n8n-io/nod",
+        "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+        "language": "TypeScript",
+        "stars": "5,022",
+        "forks": "738",
+        "author": "n8n-io",
+        "summary": "n8n 开发的开源本地个人智能体，支持自选模型并在真实网站执行追踪发票、准备通话、取消试用等任务，运行前需用户确认授权。",
+        "rank": 4,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stars": "57,135",
+        "forks": "4,728",
+        "author": "alibaba",
+        "summary": "阿里巴巴开源的代码审查工具，采用确定性流水线与 LLM Agent 混合架构，支持精准行级评论，内置多语言安全规则集并兼容主流大模型 API。",
+        "rank": 5,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "mvanhorn/last30days-skill",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "language": "Python",
+        "stars": "77,046",
+        "forks": "6,905",
+        "author": "mvanhorn",
+        "summary": "这个项目是一个AI智能体技能，能够自动检索Reddit、X、YouTube、Hacker News、Polymarket和网页等多个来源，并基于这些资料合成有依据的综合摘要。",
+        "rank": 6,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily",
+          "weekly"
+        ]
+      },
+      {
+        "title": "ChromeDevTools/chrome-devtools-mcp",
+        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "stars": "59,758",
+        "forks": "4,847",
+        "author": "ChromeDevTools",
+        "summary": "该项目把 Chrome DevTools 的调试与分析能力封装成 MCP 服务器，让编码智能体能够直接控制浏览器，并检查页面元素、网络请求、控制台日志和性能数据。",
+        "rank": 7,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "tradermonty/claude-trading-skills",
+        "url": "https://github.com/tradermonty/claude-trading-skills",
+        "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
+        "language": "Python",
+        "stars": "8,885",
+        "forks": "1,580",
+        "author": "tradermonty",
+        "summary": "该项目为股票投资者和交易者提供一组 Claude Code 技能，覆盖市场分析、技术图表、经济日历、筛选工具和交易策略开发。",
+        "rank": 8,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "ag-ui-protocol/ag-ui",
+        "url": "https://github.com/ag-ui-protocol/ag-ui",
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "language": "TypeScript",
+        "stars": "22,109",
+        "forks": "2,200",
+        "author": "ag-ui-protocol",
+        "summary": "AG-UI 是一套规范智能体与前端应用交互的协议，用于将智能体接入用户界面并统一双方的通信方式。",
+        "rank": 9,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "meta/astryx",
+        "url": "https://github.com/meta/astryx",
+        "description": "An open source design system that's fully customizable and agent ready",
+        "language": "TypeScript",
+        "stars": "33,757",
+        "forks": "2,635",
+        "author": "meta",
+        "summary": "meta/astryx 是一个开源设计系统，其组件与样式可完全自定义，并提供了便于 AI 智能体读取和调用的结构化支持。",
+        "rank": 10,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      }
+    ],
+    "monthly": [
+      {
+        "title": "Nutlope/hallmark",
+        "url": "https://github.com/Nutlope/hallmark",
+        "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+        "language": "CSS",
+        "stars": "62,666",
+        "forks": "3,461",
+        "author": "Nutlope",
+        "summary": "Nutlope/hallmark 为 Claude Code、Cursor 和 Codex 三款 AI 编程工具提供一套反 AI 套路化设计技能，用于减少 AI 生成界面常见的同质化问题。",
+        "rank": 1,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "stars": "79,793",
+        "forks": "5,424",
+        "author": "cloudflare",
+        "summary": "该项目是一个面向代码代理的安全审计技能，用于多阶段安全审计，并提供了独立验证且可机器解析的发现结果。",
+        "rank": 2,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "milind-soni/OpenMausBot",
+        "url": "https://github.com/milind-soni/OpenMausBot",
+        "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+        "language": "TypeScript",
+        "stars": "28,922",
+        "forks": "4,107",
+        "author": "milind-soni",
+        "summary": "该项目是一个开源的机器人工智能机器人替代方案，其核心功能是为机器人提供一个可用的虚拟环境。",
+        "rank": 3,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "pingdotgg/t3code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "stars": "83,305",
+        "forks": "14,661",
+        "author": "pingdotgg",
+        "summary": "该项目提供跨平台控制 Claude Code、Codex 等功能的工具。",
+        "rank": 4,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "anthropics/skills",
+        "url": "https://github.com/anthropics/skills",
+        "description": "Public repository for Agent Skills",
+        "language": "Python",
+        "stars": "202,077",
+        "forks": "23,645",
+        "author": "anthropics",
+        "summary": "该项目是一个公开的仓库，用于存放和管理 Agent 技能。",
+        "rank": 5,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "thedotmack/claude-mem",
+        "url": "https://github.com/thedotmack/claude-mem",
+        "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+        "language": "TypeScript",
+        "stars": "120,521",
+        "forks": "10,483",
+        "author": "thedotmack",
+        "summary": "该项目通过AI压缩会话内容并持久化注入，为多种AI代理在跨会话间保留和利用上下文。",
+        "rank": 6,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "Jakeschincariol/instagram-agent-skill",
+        "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+        "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+        "language": "Python",
+        "stars": "10,225",
+        "forks": "1,686",
+        "author": "Jakeschincariol",
+        "summary": "这是一个基于Claude的开源项目，通过13项技能自动化运营Instagram账号，包含26条评分钩子公式、病毒式研究、标题润色和人性化处理等功能，且免费开源。",
+        "rank": 7,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "backnotprop/plannotator",
+        "url": "https://github.com/backnotprop/plannotator",
+        "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+        "language": "TypeScript",
+        "stars": "15,613",
+        "forks": "1,489",
+        "author": "backnotprop",
+        "summary": "该项目提供一个工作区，让团队能够集中进行代码审查、注释、规划并一键将反馈发送至代理。",
+        "rank": 8,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly",
+          "monthly"
+        ]
+      },
+      {
+        "title": "Ebony-Vinyl/dsh-our-free-model",
+        "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+        "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+        "language": "JavaScript",
+        "stars": "90,191",
+        "forks": "2,553",
+        "author": "Ebony-Vinyl",
+        "summary": "该项目是一个 dsh 插件，安装后无需登录、注册或 API Key，即可免费、不限量地使用 DeepSeek V4.1 Flash 和 Kimi K3 等前沿模型。",
+        "rank": 9,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "HKUDS/DeepTutor",
+        "url": "https://github.com/HKUDS/DeepTutor",
+        "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
+        "language": "Python",
+        "stars": "64,132",
+        "forks": "7,739",
+        "author": "HKUDS",
+        "summary": "HKUDS/DeepTutor 是一个开源仓库，其核心目的是利用深度学习技术实现学生的终身个性化辅导，并通过持续适配与定制化支持提供长期学习的内容与策略。",
+        "rank": 10,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "4d22e35f54c91e8c",
+      "title": "AI 时代下的编程之乐",
+      "original_title": "Art of play in the age of AI",
+      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai",
+      "source": "GitHub Blog",
+      "source_id": "github-blog",
+      "source_url": "https://github.blog/",
+      "category": "开发工具",
+      "tags": [
+        "AI",
+        "开发者",
+        "编程"
+      ],
+      "published": "Wed, 25 Nov 2026 16:00:00 +0000",
+      "published_at": "2026-11-26T00:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "AI 使代码交付更快，开发者有更多时间投身纯粹好玩的项目，文中探讨了开发者在此过程可获得的经验与启发。",
+      "original_summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here's what we can learn through that process as developers. The post Art of play in the age of AI appeared first on T",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "c2bd7953104652e4",
+      "title": "在 Trainium3 上运行 LTX-2.5 生成视频",
+      "original_title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "source": "Hugging Face Blog",
+      "source_id": "huggingface-blog",
+      "source_url": "https://huggingface.co/blog",
+      "category": "AI 模型",
+      "tags": [
+        "Trainium3",
+        "LTX-2.5",
+        "视频生成"
+      ],
+      "published": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "published_at": "2026-11-27T08:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "LTX-2.5 视频生成模型在 Trainium3 芯片上运行。",
+      "original_summary": "",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "2af49dfd9704840b",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch-ai",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [
+        "Claude",
+        "AI",
+        "工作"
+      ],
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "published_at": "2026-11-29T04:45:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "Anthropic 已针对指控称其聊天机器人 Claude 会破坏工作进行澄清。",
+      "original_summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "8a7bedc20d3b6ed3",
+      "title": "利用光波运行AI模型的新型芯片",
+      "original_title": "A New Breed of Chip Runs AI Models Using Waves of Light",
+      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
+      "source": "Wired AI",
+      "source_id": "wired-ai",
+      "source_url": "https://www.wired.com/tag/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [
+        "光计算",
+        "光子芯片",
+        "低功耗"
+      ],
+      "published": "Fri, 27 Nov 2026 07:00:00 +0000",
+      "published_at": "2026-11-27T15:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "德国公司Q.ANT试图通过使用光进行最艰难的计算，降低运行AI模型所需的能量。",
+      "original_summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4dbec9fe10a6f796",
+      "title": "2026 Kindle Paperwhite 评测：翻页键回归，但需额外付费",
+      "original_title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+      "url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price",
+      "source": "Ars Technica",
+      "source_id": "arstechnica",
+      "source_url": "https://arstechnica.com/",
+      "category": "研究",
+      "tags": [
+        "Kindle",
+        "Paperwhite",
+        "价格"
+      ],
+      "published": "Sat, 28 Nov 2026 12:00:20 +0000",
+      "published_at": "2026-11-28T20:00:20+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "Kindle 价格上涨的速度快于其改进的速度",
+      "original_summary": "Kindles are getting costlier faster than they're getting better.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "d0fc79afa8b99c2b",
+      "title": "《Drone 2》背后的故事：我在 KubeCon + CloudNativeCon 北美 2026 闭幕主题演讲",
+      "original_title": "🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote",
+      "url": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote",
+      "source": "CNCF Blog",
+      "source_id": "cncf-blog",
+      "source_url": "https://www.cncf.io/blog/",
+      "category": "云原生",
+      "tags": [
+        "Kubernetes",
+        "AI agents",
+        "无人机"
+      ],
+      "published": "Wed, 25 Nov 2026 12:30:00 +0000",
+      "published_at": "2026-11-25T20:30:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "一次开源冒险，涵盖 Kubernetes、agent‑substrate、kagent、AI agents 与无人机等技术；演讲前 30 秒即将登台呈现“云原生无界限”主题。",
+      "original_summary": "An open source adventure featuring Kubernetes, agent-substrate, kagent, AI agents, drones, and more! Just 30 seconds before going live for the KubeCon + CloudNativeCon NA 2026 closing keynote, “Cloud Native Without Limit",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "50783689f7e9bbbc",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "original_title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "source_url": "https://www.qbitai.com/",
+      "category": "AI 模型",
+      "tags": [
+        "腾讯",
+        "WorkBuddy",
+        "AI赛马"
+      ],
+      "published": "Sun, 29 Nov 2026 06:48:54 +0000",
+      "published_at": "2026-11-29T14:48:54+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "原文未提供摘要。",
+      "original_summary": "",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "aee714e5832d25af",
+      "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "original_title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+      "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "source_url": "https://www.infoq.cn/",
+      "category": "开发工具",
+      "tags": [
+        "Qwik",
+        "HTML 注释",
+        "无序流式传输"
+      ],
+      "published": "Sun, 29 Nov 2026 11:00:00 GMT",
+      "published_at": "2026-11-29T19:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "Qwik 2.0 RC 采用新的注释标记来替换 HTML 注释，从而提升页面响应速度并提供无序流式传输功能。",
+      "original_summary": "点击查看原文>",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "96701fd47834dff7",
+      "title": "AI 生成一万个友情破裂剧本，却无法生成二十年真实流逝的人生",
+      "original_title": "芒果台拿到了它的大芒果",
+      "url": "https://www.tmtpost.com/8221795.html",
+      "source": "钛媒体",
+      "source_id": "tmtpost",
+      "source_url": "https://www.tmtpost.com/",
+      "category": "AI 模型",
+      "tags": [
+        "AI 模型",
+        "剧本生成",
+        "真实人生"
+      ],
+      "published": "Sun, 29 Nov 2026 16:08:44 +0800",
+      "published_at": "2026-11-29T16:08:44+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "AI 可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
+      "original_summary": "AI可以生成一万个关于友情破裂的剧本，却无法生成二十年真实流逝的人生。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4a05d951f6320414",
+      "title": "2027款坦克400上市 搭载AI技术 起售价24.98万元",
+      "original_title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+      "url": "https://www.ifanr.com/1696077",
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "source_url": "https://www.ifanr.com/",
+      "category": "AI 模型",
+      "tags": [
+        "车载AI",
+        "智能座舱",
+        "广州车展"
+      ],
+      "published": "Sat, 28 Nov 2026 15:09:52 +0000",
+      "published_at": "2026-11-28T23:09:52+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "2027款坦克400在广州车展发布，起售价24.98万元，硬派越野车型引入AI能力。",
+      "original_summary": "猛将也懂兵法，可当帅才。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "75f7bff6e618a5f8",
+      "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+      "original_title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+      "url": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
+      "source": "雷锋网",
+      "source_id": "leiphone",
+      "source_url": "https://www.leiphone.com/",
+      "category": "云原生",
+      "tags": [
+        "AI 训练",
+        "云原生",
+        "算力平台"
+      ],
+      "published": "Sat, 28 Nov 2026 10:40:00 +0800",
+      "published_at": "2026-11-28T10:40:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "该平台基于双城算力云平台提供AI训练、微调、推理全流程，一站式运行，解决开发环境搭建、数据预处理、模型调度、部署上线等环节的分散与重复配置问题，帮助研发与运维减少环境对齐与资源协调时间。",
+      "original_summary": "一个AI应用从想法到落地，往往要跨过不少门槛： 从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。 但对很多企业和开发者来说，这些环节往往分散在不同的平台和系统中：开发环境需要反复配置，数据需要在集群之间迁移，训练任务需要协调资源，模型上线后还要重新部署和管理。研发与运维的时间，常常消耗在环境对齐、资源协调和系统切换上。 能不能让AI开发的每一步，",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "0f8bd73c026011a7",
+      "title": "基于迁移学习的AI原生自编码器通信频谱适配",
+      "original_title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "url": "https://arxiv.org/abs/2611.34942v1",
+      "source": "arXiv AI / ML / NLP",
+      "source_id": "arxiv-ai",
+      "source_url": "https://arxiv.org/",
+      "category": "研究",
+      "tags": [
+        "自编码器",
+        "迁移学习",
+        "端到端学习"
+      ],
+      "published": "2026-11-25T18:59:57Z",
+      "published_at": "2026-11-26T02:59:57+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "端到端物理层学习用自编码器替代调制、编码和检测等独立操作；该自编码器由发射机和接收机联合训练的编码器-解码器对组成。",
+      "original_summary": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "49b54d225f5d4ed4",
+      "title": "谷歌改版取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入47亿美元",
+      "original_title": "谷歌改版，取消标志性搜索按钮；马斯克：特斯拉FSD 将推出「点到即走」；《GTA 6》首周收入 47亿美元",
+      "url": "http://www.geekpark.net/news/374627",
+      "source": "极客公园",
+      "source_id": "geekpark",
+      "source_url": "https://www.geekpark.net/",
+      "category": "AI 模型",
+      "tags": [
+        "谷歌改版",
+        "特斯拉FSD",
+        "GTA 6"
+      ],
+      "published": "Sun, 29 Nov 2026 09:19:43 +0800",
+      "published_at": "2026-11-29T09:19:43+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "消息称苹果 iPhone Duo 销量约43.57万台，国行定价15,999元起；谷歌改版取消标志性搜索按钮，马斯克称特斯拉FSD 将推出「点到即走」，《GTA 6》首周收入47亿美元",
+      "original_summary": "消息称苹果 iPhone Duo 销量突破 40 万台，国行定价 15,999 元起 11 月 28 日消息，长期关注国内手机市场份额的数码博主 @RD 观测 发文，曝光了苹果 iPhone Duo 折叠屏手机的最新销量数据，截至 2026 年第 46 周（11 月 9 日-11 月 15 日）约 43.57 万台。 作为参考，苹果在 2026 年秋季发布会上发布了旗下首款折叠屏手机 iPhone Duo，10 月 23 日正式发售，国",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "d1816ab46d80c35f",
+      "title": "AI 让“自托管”又变得好玩了",
+      "original_title": "AI 让“自托管”又变得好玩了",
+      "url": "https://www.oschina.net/news/503872/ai-made-self-hosting-fun-again",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_url": "https://www.oschina.net/",
+      "category": "AI 模型",
+      "tags": [
+        "AI 模型"
+      ],
+      "published": "Fri, 27 Nov 2026 19:30:07 +0800",
+      "published_at": "2026-11-27T19:30:07+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "一位十几年自托管的极客表示对自托管仍有热情，但懒得更新新东西，只需维持已有的服务即可。近来转向 AI，使其重新投入玩耍，因为他的基础设施前提非常朴素。",
+      "original_summary": "一个玩了十几年“自托管了”的极客，最近写了篇博客说，自己对这件事的热情又回来了。 jlelse 的说法是他从没真正停下来过，只是懒得折腾新东西了，能把已经在跑的服务维护住就够了。转折发生在最近几个月，而把他重新点燃的，是一个听上去有点讽刺的东西：AI。 作者能重新玩起来，靠的是一个很朴素的前提：他的基础设施...",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "9a813ce131eaf10e",
+      "title": "Anthropic破发！史上最大IPO，4个交易日跌穿83美元",
+      "original_title": "Anthropic破发！史上最大IPO，4个交易日跌穿83美元",
+      "url": "https://aiera.com.cn/2026/11/28/other/admin/125710/anthropic%e7%a0%b4%e5%8f%91%ef%bc%81%e5%8f%b2%e4%b8%8a%e6%9c%80%e5%a4%a7ipo%ef%bc%8c4%e4%b8%aa%e4%ba%a4%e6%98%93%e6%97%a5%e8%b7%8c%e7%a9%bf83%e7%be%8e%e5%85%83",
+      "source": "新智元",
+      "source_id": "aiera",
+      "source_url": "https://www.aiera.com.cn/",
+      "category": "AI 模型",
+      "tags": [
+        "IPO",
+        "路演",
+        "奇迹时代"
+      ],
+      "published": "Sat, 28 Nov 2026 00:04:23 +0000",
+      "published_at": "2026-11-28T08:04:23+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "阿莫迪（Dario Amodei）在路演视频里说：「如果我们把这件事做对，我们能创造一个奇迹时代。」",
+      "original_summary": "阿莫迪（Dario Amodei）在路演视频里说：「我觉得如果我们把这件事做对，我们能创造一个奇迹时代。」",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "891c2bdf6f1446c1",
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "original_title": "ArcZip：更关心「下一步」的解压工具",
+      "url": "https://sspai.com/post/119133",
+      "source": "少数派",
+      "source_id": "sspai",
+      "source_url": "https://sspai.com/",
+      "category": "开发工具",
+      "tags": [
+        "解压",
+        "工具",
+        "ArcZip"
+      ],
+      "published": "Sun, 29 Nov 2026 15:54:33 +0800",
+      "published_at": "2026-11-29T15:54:33+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "文章提到矩阵首页推荐矩阵是少数派的写作社区，主张分享真实的产品体验，有实用价值的经验与思考，并不定期挑选矩阵最优质的文章展示来自用户的最真实的体验和观点。",
+      "original_summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "53dfa59d77ebe0f6",
+      "title": "几乎所有黑五大促仍然可用",
+      "original_title": "Almost every great Black Friday deal is still available",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "source": "The Verge",
+      "source_id": "the-verge",
+      "source_url": "https://www.theverge.com/",
+      "category": "研究",
+      "tags": [
+        "黑五",
+        "促销",
+        "可用"
+      ],
+      "published": "2026-11-28T19:29:18-05:00",
+      "published_at": "2026-11-29T08:29:18+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "黑五已过去。当日相同的特惠大多仍然可用，但部分银商计划在周日凌晨早些时候结束促销",
+      "original_summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morn",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "80f8c21617046b6d",
+      "title": "The Download：Innovators Under 35 提名开放，及\"仿生之窗\"窥探大脑",
+      "original_title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand",
+      "source": "MIT Technology Review",
+      "source_id": "mit-tech-review",
+      "source_url": "https://www.technologyreview.com/",
+      "category": "研究",
+      "tags": [
+        "科技简报",
+        "Innovators Under 35",
+        "仿生技术"
+      ],
+      "published": "Fri, 27 Nov 2026 13:00:00 +0000",
+      "published_at": "2026-11-27T21:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "The Download 是每个工作日发布的科技简报，提供当日全球科技领域动态。MIT Technology Review 的 2027 Innovators Under 35 竞赛现已开放提名，本期还包含\"仿生之窗\"窥探大脑的相关内容。",
+      "original_summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Re",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "434fa9c0aba50385",
+      "title": "星途 ES7 GT 亮相广州车展，搭载 1000V 平台",
+      "original_title": "奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，搭载 1000V 平台",
+      "url": "https://www.ithome.com/1/034/173.htm",
+      "source": "IT之家",
+      "source_id": "ithome",
+      "source_url": "https://www.ithome.com/",
+      "category": "开发工具",
+      "tags": [
+        "星途 ES7 GT",
+        "广州车展",
+        "1000V 平台"
+      ],
+      "published": "Sun, 29 Nov 2026 09:26:14 GMT",
+      "published_at": "2026-11-29T17:26:14+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "奇瑞星途 ES7 GT 在广州车展亮相，定位为跨界猎装轿跑，并与星途 ES7 同场展示。",
+      "original_summary": "IT之家 11 月 29 日消息，11 月 27 日，奇瑞星途 ES7 GT 跨界猎装轿跑亮相广州车展，与星途 ES7 组成性能豪华双子星。 据介绍， 星途 ES7 GT 定位跨界猎装轿跑 ，聚焦生活场景的拓展，以 Crossover 猎装姿态平衡运动操控与空间实用性，“荧光秘境”主题座舱可适配通勤、露营、长途旅行等多元场景，让用户不用在性能与生活之间做取舍。 星途 ES7 定位性能轿跑，搭载高阶底盘与高性能动力，集中展现星途轿车的技术",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "3b069452381f169e",
+      "title": "黎曼猜想 7.6 万行形式化证明通过多机构独立验证",
+      "original_title": "黎曼猜想压缩成功！MIT全票通过：7.6万行紧凑证明无误",
+      "url": "https://news.cnblogs.com/n/846928",
+      "source": "博客园",
+      "source_id": "cnblogs",
+      "source_url": "https://www.cnblogs.com/",
+      "category": "研究",
+      "tags": [
+        "形式化证明",
+        "机器证明",
+        "数学"
+      ],
+      "published": "Sun, 29 Nov 2026 07:06:54 GMT",
+      "published_at": "2026-11-29T15:06:54+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "该证明代码已通过 MIT、滑铁卢大学等机构及多个独立机器证明内核的交叉验证，结果全部接受、零拒绝。",
+      "original_summary": "新智元报道 就在刚刚，黎曼猜想的 7.6 万行证明，已正式通过全球顶级学术机构的独立验证！ 这 7.6 万行的形式化证明代码，一举通过了 MIT、滑铁卢大学等多家全球顶级机构，以及多个独立机器证明内核的全面、交叉验证。 结果是：全部接受，零拒绝。 11 月 28 日凌晨 01:27，MIT 数学家 本文链接",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "889a80a17ee0e765",
+      "title": "KaiwuDB 分析平台 KIP 能做什么，怎么开始使用？",
+      "original_title": "KaiwuDB 分析平台 KIP 能做什么，怎么开始使用？",
+      "url": "https://segmentfault.com/q/1010000048428003",
+      "source": "SegmentFault",
+      "source_id": "segmentfault",
+      "source_url": "https://segmentfault.com/",
+      "category": "开发工具",
+      "tags": [
+        "KaiwuDB",
+        "KIP",
+        "分析平台"
+      ],
+      "published": "2026-11-26T20:46:38+08:00",
+      "published_at": "2026-11-26T20:46:38+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "KaiwuDB 分析平台 KIP 能做什么，怎么开始使用？",
+      "original_summary": "KaiwuDB 分析平台 KIP 能做什么，怎么开始使用？",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "10622551406591ad",
+      "title": "生命灵数计算器：算法与分歧透明",
+      "original_title": "[推广] 做了个生命灵数计算器，把算法和分歧都摊开了",
+      "url": "https://www.v2ex.com/t/1260726",
+      "source": "V2EX",
+      "source_id": "v2ex",
+      "source_url": "https://www.v2ex.com/",
+      "category": "研究",
+      "tags": [
+        "算法公开",
+        "运数规则",
+        "结果核对"
+      ],
+      "published": "2026-11-29T09:23:02Z",
+      "published_at": "2026-11-29T17:23:02+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "不同网站同生日算法不一，用户虽有数字仍想核对，但大多数计算器仅给结果不显流程。作者自站提供规则：月日年各降位遇11/22/33停住，三者相加再降位，并公开算例 20091111 直接得 33。",
+      "original_summary": "查 life path 这个词时发现一件挺别扭的事：同一个生日，不同网站算出来的数字不一样。 搜这个词的人，手里往往已经有个数字了（朋友说的、别的站给的），他来搜是想核对。但大部分计算器只给结果不给过程，他没法判断该信谁。 站是我自己做的。 规则：月、日、年各自降位，遇到 11/22/33 停住，三者相加再降位。 举个最看得出分歧的例子，2009 年 11 月 11 日： 11 + 11 + (2+0+0+9=11) = 33 整串直接",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "7a696d8bf25f628f",
+      "title": "图书作者指控英伟达做种盗版电子书",
+      "original_title": "图书作者指控英伟达做种盗版电子书",
+      "url": "https://www.solidot.org/story?sid=86020",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_url": "https://www.solidot.org/",
+      "category": "安全",
+      "tags": [
+        "版权",
+        "盗版",
+        "BitTorrent"
+      ],
+      "published": "Sat, 28 Nov 2026 23:37:07 +0800",
+      "published_at": "2026-11-28T23:37:07+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "作者称英伟达从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书并通过 BitTorrent 做种，虽实施部分限制但未完全禁止，且通过 PDF Extraction Project 与商业伙伴共享约 2.5 亿页盗",
+      "original_summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "bbd93c6708a57349",
+      "title": "如何选择应用现代化的下一个安全步骤",
+      "original_title": "How to choose the next safe step in application modernization",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
+      "source": "GitHub Blog",
+      "source_id": "github-blog",
+      "source_url": "https://github.blog/",
+      "category": "开发工具",
+      "tags": [
+        "应用现代化",
+        "GitHub Copilot",
+        "遗留应用"
+      ],
+      "published": "Wed, 25 Nov 2026 15:00:00 +0000",
+      "published_at": "2026-11-25T23:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "了解如何评估遗留应用、选择有边界的现代化步骤，并用 GitHub Copilot agent skill 复用该方法。",
+      "original_summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "a734da9d3a1d8760",
+      "title": "llama.cpp 发布 AMD Ryzen 与 Radeon 基准测试仪表盘",
+      "original_title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "source": "Hugging Face Blog",
+      "source_id": "huggingface-blog",
+      "source_url": "https://huggingface.co/blog",
+      "category": "开发工具",
+      "tags": [
+        "llama.cpp",
+        "AMD",
+        "基准测试"
+      ],
+      "published": "Thu, 26 Nov 2026 11:37:17 GMT",
+      "published_at": "2026-11-26T19:37:17+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "llama.cpp 推出面向 AMD Ryzen 处理器与 Radeon 显卡的基准测试仪表盘，方便开发者评估大模型在 AMD 硬件上的推理性能。",
+      "original_summary": "",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "7c875fdd7738d5e8",
+      "title": "OpenAI 对苹果提起反诉，指控其非法施压供应商",
+      "original_title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch-ai",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/",
+      "category": "安全",
+      "tags": [
+        "OpenAI",
+        "Apple",
+        "法律纠纷"
+      ],
+      "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "published_at": "2026-11-29T01:46:47+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "苹果今夏起诉 OpenAI 后，OpenAI 以反诉回应，指控苹果非法向供应商施加压力。",
+      "original_summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4ba3d6965f092d81",
+      "title": "Meta 拒绝共享 Muse 进行测试，英国金融监管机构投诉",
+      "original_title": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
+      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains",
+      "source": "Wired AI",
+      "source_id": "wired-ai",
+      "source_url": "https://www.wired.com/tag/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [
+        "Meta",
+        "Muse",
+        "FCA"
+      ],
+      "published": "Thu, 26 Nov 2026 10:51:27 +0000",
+      "published_at": "2026-11-26T18:51:27+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "监管机构警告，在公司于周二拒绝合作进行联合测试后，将推出个人助手时面临“另一种攻击力”。",
+      "original_summary": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4341f05a42901a68",
+      "title": "Ars 能找到的最佳黑色星期五优惠",
+      "original_title": "The best Black Friday deals Ars could find",
+      "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find",
+      "source": "Ars Technica",
+      "source_id": "arstechnica",
+      "source_url": "https://arstechnica.com/",
+      "category": "开发工具",
+      "tags": [
+        "黑色星期五",
+        "优惠",
+        "Ars"
+      ],
+      "published": "Fri, 27 Nov 2026 17:05:37 +0000",
+      "published_at": "2026-11-28T01:05:37+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "Ars 汇总了其能找到的黑色星期五优惠。",
+      "original_summary": "Perhaps some commerce, to help all the Turkey Day leftovers go down easier?",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "ff2c732ca71c319a",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "original_title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "source_url": "https://www.qbitai.com/",
+      "category": "AI 模型",
+      "tags": [
+        "AI",
+        "内部信",
+        "竞争"
+      ],
+      "published": "Sun, 29 Nov 2026 06:37:47 +0000",
+      "published_at": "2026-11-29T14:37:47+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "一则称“AI股神”的内部信被曝光，其中称A社之外，皆为输家。",
+      "original_summary": "",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "72a3e0acb7b2a3da",
+      "title": "Datadog 引入生产环境实验能力，增强 AI 智能体可观测性",
+      "original_title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "source_url": "https://www.infoq.cn/",
+      "category": "开发工具",
+      "tags": [
+        "Datadog",
+        "AI 智能体",
+        "可观测性"
+      ],
+      "published": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "published_at": "2026-11-29T18:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "original_summary": "点击查看原文>",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "cf602170f529e716",
+      "title": "字节三个男人，盘出两张豆包脸",
+      "original_title": "字节三个男人，盘出两张豆包脸",
+      "url": "https://www.tmtpost.com/8221798.html",
+      "source": "钛媒体",
+      "source_id": "tmtpost",
+      "source_url": "https://www.tmtpost.com/",
+      "category": "AI 模型",
+      "tags": [
+        "字节",
+        "AI",
+        "研究"
+      ],
+      "published": "Sun, 29 Nov 2026 16:08:43 +0800",
+      "published_at": "2026-11-29T16:08:43+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "既要严肃，又要活泼",
+      "original_summary": "既要严肃，又要活泼",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "332d9515f0a31312",
+      "title": "长城为何仍坚持HEV",
+      "original_title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+      "url": "https://www.ifanr.com/1696066",
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "source_url": "https://www.ifanr.com/",
+      "category": "研究",
+      "tags": [
+        "HEV",
+        "混动",
+        "长城"
+      ],
+      "published": "Sat, 28 Nov 2026 14:49:04 +0000",
+      "published_at": "2026-11-28T22:49:04+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "纯电兴起，但HEV仍是长城的重要产品，满足成本和续航需求。",
+      "original_summary": "纯电很猛，但纯电不是全部，更不是长城的全部。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "37fa45acccca9343",
+      "title": "闪科光联完成数千万天使轮融资",
+      "original_title": "独家丨瞄准 AI 算力天花板，「闪科光联」完成数千万融资",
+      "url": "https://www.leiphone.com/category/ai/ilqJyKclWkhaWIps.html",
+      "source": "雷锋网",
+      "source_id": "leiphone",
+      "source_url": "https://www.leiphone.com/",
+      "category": "研究",
+      "tags": [
+        "MicroLED",
+        "光互连",
+        "AI算力"
+      ],
+      "published": "Sat, 28 Nov 2026 03:14:00 +0800",
+      "published_at": "2026-11-28T03:14:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "AI算力成本中心从‘计算’转向‘连接’，公司研发MicroLED高速光互连芯片与光引擎",
+      "original_summary": "“AI算力的成本中心正在从‘计算’转向‘连接’。” 雷峰网·鲸犀独家获悉，MicroLED 高速光互连芯片与光引擎研发商「闪科光联」近日完成数千万元人民币天使轮融资。 种子轮由励石创投独家投资，天使轮由商汤国香、长石资本、厚雪资本联合领投，险峰长青（K2）、磐霖资本、小苗朗程、柯熙创投等多家产业基金共同跟投。 鲸犀进一步获悉，闪科光联成立于 2026 年 9 月，创始人周秋桂博士毕业于美国弗吉尼亚大学，师从“全球 APD 之父” Joe",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "2651bd036685381f",
+      "title": "论文证明 Tokenization 不属于 APX 复杂度类",
+      "original_title": "Tokenisation is not in APX",
+      "url": "https://arxiv.org/abs/2611.34938v1",
+      "source": "arXiv AI / ML / NLP",
+      "source_id": "arxiv-ai",
+      "source_url": "https://arxiv.org/",
+      "category": "研究",
+      "tags": [
+        "Tokenization",
+        "复杂度理论",
+        "NLP"
+      ],
+      "published": "2026-11-25T18:59:38Z",
+      "published_at": "2026-11-26T02:59:38+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "研究指出，除非 P=NP，否则不存在多项式时间算法能找到目标函数在常数因子范围内的最优 Tokenizer，即 Tokenization 不属于 APX 复杂度类。",
+      "original_summary": "In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We ",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "399095e8af56e4fb",
+      "title": "OpenAI反诉苹果窃取商业机密",
+      "original_title": "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作",
+      "url": "http://www.geekpark.net/news/374621",
+      "source": "极客公园",
+      "source_id": "geekpark",
+      "source_url": "https://www.geekpark.net/",
+      "category": "安全",
+      "tags": [
+        "OpenAI",
+        "苹果",
+        "商业机密"
+      ],
+      "published": "Sat, 28 Nov 2026 08:53:50 +0800",
+      "published_at": "2026-11-28T08:53:50+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "OpenAI在加州圣何塞联邦法院反诉苹果，指控其窃取商业机密并阻挠与硬件供应商合作；苹果今年7月曾起诉OpenAI，双方现为互诉。OpenAI正筹备推出个人设备，并称有望在苹果视为自家地盘的领域胜过苹果。",
+      "original_summary": "OpenAI 转守为攻：反诉苹果窃密，喊话「不公平竞争」 当地时间周五（27 日），OpenAI 在美国加利福尼亚州圣何塞联邦法院对苹果提起反诉，指控苹果窃取其商业机密，并阻挠其与硬件供应商合作。 今年 7 月，苹果曾以窃取商业机密为由起诉 OpenAI。随着 OpenAI 反诉，这场官司从苹果一方起诉变成了双方互诉。 据报道，OpenAI 正准备推出一系列新的个人设备，并称这些设备有望「在苹果视为自家地盘的领域胜过苹果」。 据报道，O",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "f49e1f9fa3109e5d",
+      "title": "微信开源 WeMM-Ecom 多模态基础模型家族",
+      "original_title": "微信开源 WeMM-Ecom：多模态基础模型家族、基于真实电商需求驱动",
+      "url": "https://www.oschina.net/news/503871",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_url": "https://www.oschina.net/",
+      "category": "AI 模型",
+      "tags": [
+        "多模态",
+        "电商",
+        "开源"
+      ],
+      "published": "Fri, 27 Nov 2026 19:20:47 +0800",
+      "published_at": "2026-11-27T19:20:47+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "腾讯微信视觉团队发布 WeMM-Ecom，面向真实电商需求，代码放在 GitHub 的 Tencent/WeMM-Ecom，权重同步至 Hugging Face；通用多模态模型难以识别外观相似、总重相同但属于不同 SKU 的商品。",
+      "original_summary": "一袋 500g 装的咖啡豆，和两袋 250g 的组合装，外观相似、总重一样，但它们不是一个 SKU。这种差别，通用多模态模型基本看不出来。 这正是腾讯微信视觉团队做 WeMM-Ecom 的出发点。他们今天发布了开源公告，代码放在 GitHub 的 Tencent/WeMM-Ecom，权重同步上了 Hugging Face。公告里有句话说得很准：让通用大模型\"看商品...",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "bc90addedde0cdd1",
+      "title": "GPT-6 Astra冲刺大一统理论，比黎曼猜想更震撼！奥特曼力转",
+      "original_title": "GPT-6 Astra冲刺大一统理论，比黎曼猜想更震撼！奥特曼力转",
+      "url": "https://aiera.com.cn/2026/11/28/other/admin/125702/gpt-6-astra%e5%86%b2%e5%88%ba%e5%a4%a7%e4%b8%80%e7%bb%9f%e7%90%86%e8%ae%ba%ef%bc%8c%e6%af%94%e9%bb%8e%e6%9b%bc%e7%8c%9c%e6%83%b3%e6%9b%b4%e9%9c%87%e6%92%bc%ef%bc%81%e5%a5%a5%e7%89%b9%e6%9b%bc%e5%8a%9b",
+      "source": "新智元",
+      "source_id": "aiera",
+      "source_url": "https://www.aiera.com.cn/",
+      "category": "AI 模型",
+      "tags": [
+        "GPT-6",
+        "大统一理论",
+        "奥特曼"
+      ],
+      "published": "Sat, 28 Nov 2026 00:04:05 +0000",
+      "published_at": "2026-11-28T08:04:05+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "物理学界和AI圈，今天同时震动了。斯坦福物理学家Venkatesa Chandrasekaran在arXiv丢出一篇83页重磅论文。",
+      "original_summary": "物理学界和AI圈，今天同时震动了。 斯坦福物理学家Venkatesa Chandrasekaran在arXiv丢出一篇83页重磅论文——",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "58ffcf9cc360d41a",
+      "title": "黑五数码硬件优惠",
+      "original_title": "「黑五」值得买：不容错过的数码硬件优惠",
+      "url": "https://sspai.com/post/119651",
+      "source": "少数派",
+      "source_id": "sspai",
+      "source_url": "https://sspai.com/",
+      "category": "开发工具",
+      "tags": [
+        "数码硬件",
+        "黑五",
+        "优惠"
+      ],
+      "published": "Sat, 28 Nov 2026 11:30:00 +0800",
+      "published_at": "2026-11-28T11:30:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "除了软件服务，黑五还有数码硬件值得关注。",
+      "original_summary": "除了软件服务，这个黑五还有这些硬件值得一看。 查看全文",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "59bb668ce0f0b810",
+      "title": "戈维智能户外灯具30%折扣",
+      "original_title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "source_id": "the-verge",
+      "source_url": "https://www.theverge.com/",
+      "category": "云原生",
+      "tags": [
+        "智能灯光",
+        "折扣",
+        "黑五日"
+      ],
+      "published": "2026-11-28T16:15:00-05:00",
+      "published_at": "2026-11-29T05:15:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "戈维的 50 英尺永久户外灯 2 目前在亚马逊和戈维均售价 $125.99，折扣 $54，低于往期最低价，黑五日促销。",
+      "original_summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you ne",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "1da2b86802a445ea",
+      "title": "MIT Technology Review 2027 年度“35 岁以下创新者”评选开放报名",
+      "original_title": "Our 2027 Innovators Under 35 competition is now open",
+      "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate",
+      "source": "MIT Technology Review",
+      "source_id": "mit-tech-review",
+      "source_url": "https://www.technologyreview.com/",
+      "category": "研究",
+      "tags": [
+        "MIT Technology Review",
+        "青年创新者",
+        "年度评选"
+      ],
+      "published": "Fri, 27 Nov 2026 10:48:47 +0000",
+      "published_at": "2026-11-27T18:48:47+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "MIT Technology Review 每年评选 35 位全球顶尖青年科学家、创业者与发明家，授予“35 岁以下创新者”称号，2027 年度评选自今日起开放。",
+      "original_summary": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition i",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "8abdf1e178fe06fe",
+      "title": "英国被曝拟向流媒体用户征收 BBC 牌照费：每年 180 英镑，最早 2028 年生效",
+      "original_title": "英国被曝拟向流媒体用户征收 BBC 牌照费：每年 180 英镑，最早 2028 年生效",
+      "url": "https://www.ithome.com/1/034/171.htm",
+      "source": "IT之家",
+      "source_id": "ithome",
+      "source_url": "https://www.ithome.com/",
+      "category": "研究",
+      "tags": [
+        "BBC",
+        "流媒体",
+        "费用"
+      ],
+      "published": "Sun, 29 Nov 2026 09:22:15 GMT",
+      "published_at": "2026-11-29T17:22:15+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "IT之家 11 月 29 日报道，泰晤士报称英国文化大臣丽莎·南迪计划在圣诞节前宣布BBC资助模式改革，若通过则流媒体平台用户除订阅费外需缴纳BBC牌照费，每年约180英镑，首批生效2028年。",
+      "original_summary": "IT之家 11 月 29 日消息，据星期日泰晤士报爆料，英国文化大臣丽莎 · 南迪（Lisa Nandy）预计将在圣诞节前宣布对该国家广播公司资助模式的重大改革。 若改革通过，Netflix、亚马逊 Prime Video、Disney+ 等流媒体平台的用户除订阅费外，还需缴纳 BBC 牌照费，最早 2028 年生效。 报道指出，即使这些用户不观看 BBC 的节目，也可能被要求缴纳目前标准为每年 180 英镑 （IT之家注：现汇率约合 ",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "0c3590f0e8473184",
+      "title": "人均套现2.8亿美元！Anthropic七位联创被曝：IPO当天套近20亿美元",
+      "original_title": "人均套现2.8亿美元！Anthropic七位联创被曝：IPO当天套现近20亿美元",
+      "url": "https://news.cnblogs.com/n/846927",
+      "source": "博客园",
+      "source_id": "cnblogs",
+      "source_url": "https://www.cnblogs.com/",
+      "category": "AI 模型",
+      "tags": [
+        "Anthropic",
+        "IPO",
+        "SEC"
+      ],
+      "published": "Sun, 29 Nov 2026 07:03:53 GMT",
+      "published_at": "2026-11-29T15:03:53+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "据美国 SEC 文件显示，Anthropic七位联创在IPO首日各以每股83美元价格抛售3378378股A类普通股，每人套现约2.8亿美元，合计近20亿美元",
+      "original_summary": "新智元报道 A\\上市，好一场泼天富贵啊！ 据美国 SEC 文件显示，在 IPO 首日，7 位 Anthropic 联创各自套现约 2.8 亿美元。 他们各自以每股 83 美元的价格，抛售了3,378,378 股A类普通股。 7 个人，仅在敲钟的一瞬间，从这场资本盛宴中变现近 20 亿美元（约合 14 本文链接",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "1291725dfd0422f1",
+      "title": "KaiwuDB 最新发布的 Grafana 数据源插件怎么装、怎么配？",
+      "original_title": "KaiwuDB 最新发布的 Grafana 数据源插件怎么装、怎么配？",
+      "url": "https://segmentfault.com/q/1010000048427819",
+      "source": "SegmentFault",
+      "source_id": "segmentfault",
+      "source_url": "https://segmentfault.com/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "2026-11-26T18:07:18+08:00",
+      "published_at": "2026-11-26T18:07:18+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "KaiwuDB 最新发布的 Grafana 数据源插件怎么装、怎么配？",
+      "original_summary": "KaiwuDB 最新发布的 Grafana 数据源插件怎么装、怎么配？",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "4ac03e2d7acbbb2e",
+      "title": "[酷工作] [深圳 11.29 岗位更新] SHEIN 内推：广告/搜推算法/多模态/后端/大数据， 30-90K",
+      "original_title": "[酷工作] [深圳 11.29 岗位更新] SHEIN 内推：广告/搜推算法/多模态/后端/大数据， 30-90K",
+      "url": "https://www.v2ex.com/t/1260725",
+      "source": "V2EX",
+      "source_id": "v2ex",
+      "source_url": "https://www.v2ex.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "2026-11-29T09:22:21Z",
+      "published_at": "2026-11-29T17:22:21+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "更新了一批 SHEIN 当前深圳 base 的全量 26 个技术类岗位和对应薪资（上次发布是两个月前）。 近期更新的有： 广告系统开发负责人 60-90K 深圳 本科 海外广告算法 TL 60-90K 深南沪 硕士 5 年+ 搜推算法专家 60-90K 深沪 硕士 商品治理算法专家 45-75K 深南沪 硕士 多模态比价算法 45-75K 深沪 硕士 广告选品发券算法 50-60K 深南 硕士 广告出价机制算法 40-65K 深 5 年",
+      "original_summary": "更新了一批 SHEIN 当前深圳 base 的全量 26 个技术类岗位和对应薪资（上次发布是两个月前）。 近期更新的有： 广告系统开发负责人 60-90K 深圳 本科 海外广告算法 TL 60-90K 深南沪 硕士 5 年+ 搜推算法专家 60-90K 深沪 硕士 商品治理算法专家 45-75K 深南沪 硕士 多模态比价算法 45-75K 深沪 硕士 广告选品发券算法 50-60K 深南 硕士 广告出价机制算法 40-65K 深 5 年",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "652b0744b37a5b75",
+      "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+      "original_title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+      "url": "https://www.solidot.org/story?sid=86019",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_url": "https://www.solidot.org/",
+      "category": "安全",
+      "tags": [],
+      "published": "Sat, 28 Nov 2026 23:03:53 +0800",
+      "published_at": "2026-11-28T23:03:53+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几",
+      "original_summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "3d2697b636d74b83",
+      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "original_title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "source": "Hugging Face Blog",
+      "source_id": "huggingface-blog",
+      "source_url": "https://huggingface.co/blog",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Thu, 26 Nov 2026 05:05:36 GMT",
+      "published_at": "2026-11-26T13:05:36+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "",
+      "original_summary": "",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "3b601806e50ea410",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "original_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch-ai",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/",
+      "category": "安全",
+      "tags": [],
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "published_at": "2026-11-28T22:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "original_summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "db998354f98b53bb",
+      "title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
+      "original_title": "Airplane Turbulence Is Extremely Hard to Predict, but Maybe Not for Long",
+      "url": "https://www.wired.com/story/airplane-turbulence-is-extremely-hard-to-predict-and-avoid",
+      "source": "Wired AI",
+      "source_id": "wired-ai",
+      "source_url": "https://www.wired.com/tag/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Wed, 25 Nov 2026 11:30:00 +0000",
+      "published_at": "2026-11-25T19:30:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
+      "original_summary": "The “hardest remaining problem in classical physics” gets a boost from terabytes of crowdsourced data and new ways of using machine learning and AI.",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "f5c9e100872f3ff6",
+      "title": "英特尔面临让出10%股权以解锁补助的压力",
+      "original_title": "Intel faced a choice: Give Trump 10% or face the consequences",
+      "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences",
+      "source": "Ars Technica",
+      "source_id": "arstechnica",
+      "source_url": "https://arstechnica.com/",
+      "category": "研究",
+      "tags": [
+        "英特尔",
+        "股权",
+        "补助"
+      ],
+      "published": "Fri, 27 Nov 2026 12:05:01 +0000",
+      "published_at": "2026-11-27T20:05:01+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "英特尔被施压，需让出10%股权才能获取承诺的数十亿美元补助。",
+      "original_summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "40c14367680e93d5",
+      "title": "机器人“三折叠”设计明年量产",
+      "original_title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "source_url": "https://www.qbitai.com/",
+      "category": "研究",
+      "tags": [
+        "机器人",
+        "三折叠",
+        "家庭市场"
+      ],
+      "published": "Sun, 29 Nov 2026 04:53:48 +0000",
+      "published_at": "2026-11-29T12:53:48+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "机器人采用三折叠结构，计划明年量产并进入家庭市场。",
+      "original_summary": "",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "43f19558fc7a3eee",
+      "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "original_title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "source_url": "https://www.infoq.cn/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Sun, 29 Nov 2026 10:00:00 GMT",
+      "published_at": "2026-11-29T18:00:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "点击查看原文>",
+      "original_summary": "点击查看原文>",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "549a07e16bca7527",
+      "title": "具身智能的终局玩家，可能不是机器人公司",
+      "original_title": "具身智能的终局玩家，可能不是机器人公司",
+      "url": "https://www.tmtpost.com/8221832.html",
+      "source": "钛媒体",
+      "source_id": "tmtpost",
+      "source_url": "https://www.tmtpost.com/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Sun, 29 Nov 2026 16:08:39 +0800",
+      "published_at": "2026-11-29T16:08:39+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+      "original_summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "d6fbef4ec3541b95",
+      "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+      "original_title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
+      "url": "https://www.ifanr.com/1696049",
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "source_url": "https://www.ifanr.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Sat, 28 Nov 2026 14:13:03 +0000",
+      "published_at": "2026-11-28T22:13:03+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "original_summary": "李斌认为，纯电的未来是光明的，纯电的蔚来也是光明的。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "237d136cf5c8a544",
+      "title": "独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资",
+      "original_title": "独家丨自研微水洗澡机，「润泽智造」拿下数百万元天使轮融资",
+      "url": "https://www.leiphone.com/category/weiwu/TThdKrM8psZJIudr.html",
+      "source": "雷锋网",
+      "source_id": "leiphone",
+      "source_url": "https://www.leiphone.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Sat, 28 Nov 2026 03:06:00 +0800",
+      "published_at": "2026-11-28T03:06:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "雷峰网·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。 润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。 据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。 也就是说，洗澡过程中的清洁、污水回收、晾干等步骤都可以用一台机器完成，取",
+      "original_summary": "雷峰网·鲸犀独家报道，微水清洁技术研发商「润泽智造」近期完成数百万元人民币天使轮融资，由一家市场化投资机构领投，金隼投资担任独家财务顾问。 润泽智造成立于 2025 年，旗下品牌“羽鸣 eoomii”主打的产品是一款便携式微水洗澡机。 据鲸犀了解，这款产品仅重约 4.9 千克，将清洗与烘干整合为一套“微水洗干一体”的自动化流程，聚焦于缺水环境下的个人清洁日用场景。 也就是说，洗澡过程中的清洁、污水回收、晾干等步骤都可以用一台机器完成，取",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "1fd2087c540f058f",
+      "title": "Can image generation help visual reasoning? An empirical study",
+      "original_title": "Can image generation help visual reasoning? An empirical study",
+      "url": "https://arxiv.org/abs/2611.34935v1",
+      "source": "arXiv AI / ML / NLP",
+      "source_id": "arxiv-ai",
+      "source_url": "https://arxiv.org/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "2026-11-25T18:59:31Z",
+      "published_at": "2026-11-26T02:59:31+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the ",
+      "original_summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the ",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "df51c3c22de99e67",
+      "title": "大厂的应届生名额，正在先让给 AI 预算",
+      "original_title": "大厂的应届生名额，正在先让给 AI 预算",
+      "url": "http://www.geekpark.net/news/374601",
+      "source": "极客公园",
+      "source_id": "geekpark",
+      "source_url": "https://www.geekpark.net/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Fri, 27 Nov 2026 17:26:31 +0800",
+      "published_at": "2026-11-27T17:26:31+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "在 AI 时代，最敢给自身组织结构动刀、同时也最能整活的大厂微软，又成为了新的 AI 组织实践者。但这次微软带来的不是好消息，而是公开承认「微软已经延缓了应届生的招聘进度」。 不久前的 The Pragmatic Engineer 播客里，主持人问微软 CEO 萨提亚·纳德拉「微软还招不招应届生」时， 纳德拉在节目上公开承认微软应届生招聘的确放慢了，还表示「很多公司都这样」 。 对于这个结论，他解释道眼下「首要任务是确保我们内部的所有人",
+      "original_summary": "在 AI 时代，最敢给自身组织结构动刀、同时也最能整活的大厂微软，又成为了新的 AI 组织实践者。但这次微软带来的不是好消息，而是公开承认「微软已经延缓了应届生的招聘进度」。 不久前的 The Pragmatic Engineer 播客里，主持人问微软 CEO 萨提亚·纳德拉「微软还招不招应届生」时， 纳德拉在节目上公开承认微软应届生招聘的确放慢了，还表示「很多公司都这样」 。 对于这个结论，他解释道眼下「首要任务是确保我们内部的所有人",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "d6e0766ee6ff5e31",
+      "title": "🔥🔥开源接口平台 v6.5.3 发布",
+      "original_title": "🔥🔥开源接口平台 v6.5.3 发布",
+      "url": "https://www.oschina.net/news/503870",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_url": "https://www.oschina.net/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Fri, 27 Nov 2026 17:48:28 +0800",
+      "published_at": "2026-11-27T17:48:28+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "ApiGo 是一款在线接口开发和管理平台，多数据库插件化数据源框架、SQL2API 。支持 WorkBuddy、千问办公、Trea Work、豆包等 AI 办公平台 MCP 接入。支持接入（mysql、oracle、达梦、TiDB、DolphinDB、Hive、DuckDB ）等 SQL 或 NoSQL 数据源，在线可视化编写 SQL 快速发布接口，支持接口上下线、接口管理、接口限流、权限...",
+      "original_summary": "ApiGo 是一款在线接口开发和管理平台，多数据库插件化数据源框架、SQL2API 。支持 WorkBuddy、千问办公、Trea Work、豆包等 AI 办公平台 MCP 接入。支持接入（mysql、oracle、达梦、TiDB、DolphinDB、Hive、DuckDB ）等 SQL 或 NoSQL 数据源，在线可视化编写 SQL 快速发布接口，支持接口上下线、接口管理、接口限流、权限...",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "929c9534f89a39d4",
+      "title": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明",
+      "original_title": "Gemini 4 Carbon点亮8颗太阳！70年几何悬案告破，只用6页神级证明",
+      "url": "https://aiera.com.cn/2026/11/28/other/admin/125680/gemini-4-carbon%e7%82%b9%e4%ba%ae8%e9%a2%97%e5%a4%aa%e9%98%b3%ef%bc%8170%e5%b9%b4%e5%87%a0%e4%bd%95%e6%82%ac%e6%a1%88%e5%91%8a%e7%a0%b4%ef%bc%8c%e5%8f%aa%e7%94%a86%e9%a1%b5%e7%a5%9e%e7%ba%a7%e8%af%81",
+      "source": "新智元",
+      "source_id": "aiera",
+      "source_url": "https://www.aiera.com.cn/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Sat, 28 Nov 2026 00:03:37 +0000",
+      "published_at": "2026-11-28T08:03:37+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "你还记得高中地理课上的晨昏线吗？ 这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。",
+      "original_summary": "你还记得高中地理课上的晨昏线吗？ 这个寻常的物理现象，在数学家眼中却是极具挑战的几何谜题。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "bb77e3fa072b3d50",
+      "title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
+      "original_title": "本月玩什么｜GTA VI、塞尔达传说 时之笛、魔兽世界：无限",
+      "url": "https://sspai.com/post/119686",
+      "source": "少数派",
+      "source_id": "sspai",
+      "source_url": "https://sspai.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Sat, 28 Nov 2026 08:47:47 +0800",
+      "published_at": "2026-11-28T08:47:47+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
+      "original_summary": "以上便是部分近期值得探讨的新游信息汇总，个人角度仅供参考。本期不设特定有奖互动话题，欢迎你在评论区分享11月新作游玩体验，可以是本文出现的，也可以是本文未提及、但你特别想推荐给派友的。我们下期再见！> ... 查看全文",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "b5847e0c4c28722a",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "original_title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "source": "The Verge",
+      "source_id": "the-verge",
+      "source_url": "https://www.theverge.com/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "2026-11-28T15:15:00-05:00",
+      "published_at": "2026-11-29T04:15:00+08:00",
+      "fetched_at": "2026-11-29T17:39:23.025774+08:00",
+      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in b",
+      "original_summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in b",
+      "localized": false,
+      "stale": false
+    }
+  ],
+  "news_generated_at": "2026-11-29T17:39:23.025774+08:00",
+  "news_sources": [
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "url": "https://github.blog/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "wired-ai",
+      "name": "Wired AI",
+      "url": "https://www.wired.com/tag/artificial-intelligence/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "cncf-blog",
+      "name": "CNCF Blog",
+      "url": "https://www.cncf.io/blog/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "linux-foundation",
+      "name": "Linux Foundation",
+      "url": "https://www.linuxfoundation.org/blog/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "url": "https://www.qbitai.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "url": "https://36kr.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "url": "https://www.infoq.cn/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体",
+      "url": "https://www.tmtpost.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "url": "https://www.ifanr.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "leiphone",
+      "name": "雷锋网",
+      "url": "https://www.leiphone.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "arxiv-ai",
+      "name": "arXiv AI / ML / NLP",
+      "url": "https://arxiv.org/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "geekpark",
+      "name": "极客公园",
+      "url": "https://www.geekpark.net/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "oschina",
+      "name": "开源中国",
+      "url": "https://www.oschina.net/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "aiera",
+      "name": "新智元",
+      "url": "https://www.aiera.com.cn/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "csdn",
+      "name": "CSDN",
+      "url": "https://www.csdn.net/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "url": "https://sspai.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "url": "https://www.theverge.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "venturebeat-ai",
+      "name": "VentureBeat AI",
+      "url": "https://venturebeat.com/category/ai/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "mit-tech-review",
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "DeepMind Blog",
+      "url": "https://deepmind.google/blog/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "url": "https://www.ithome.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "cnblogs",
+      "name": "博客园",
+      "url": "https://www.cnblogs.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "landiannews",
+      "name": "蓝点网",
+      "url": "https://www.landiannews.com/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "segmentfault",
+      "name": "SegmentFault",
+      "url": "https://segmentfault.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "v2ex",
+      "name": "V2EX",
+      "url": "https://www.v2ex.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "solidot",
+      "name": "Solidot",
+      "url": "https://www.solidot.org/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "freebuf",
+      "name": "FreeBuf",
+      "url": "https://www.freebuf.com/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "apple-ml",
+      "name": "Apple Machine Learning",
+      "url": "https://machinelearning.apple.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "openai-blog",
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "36kr-article",
+      "name": "36氪 文章",
+      "url": "https://36kr.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    },
+    {
+      "id": "36kr-newsflash",
+      "name": "36氪 快讯",
+      "url": "https://36kr.com/",
+      "status": "ok",
+      "last_success_at": "2026-11-29T17:39:23.025774+08:00"
+    }
+  ]
+}
