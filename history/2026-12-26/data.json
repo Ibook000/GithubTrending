@@ -1,0 +1,2079 @@
+{
+  "schema_version": "1.0",
+  "site": {
+    "name": "GitHub 趋势雷达",
+    "url": "https://Ibook000.github.io/GithubTrending"
+  },
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T16:06:10.341681+08:00",
+  "source": "https://github.com/trending",
+  "periods": {
+    "daily": [
+      {
+        "title": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart",
+        "stars": "78,519",
+        "forks": "3,271",
+        "author": "ccch1mneyyy",
+        "summary": "该 GitHub 项目 dshgo 旨在将 DeepSeek Harness 中的 Claude Code、Codex、Antigravity 等 Agent 包嵌入手机本机运行，并实现远程控制电脑的功能，从而提供本地执行与云端协同的双重模式。",
+        "rank": 1,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "stars": "10,366",
+        "forks": "643",
+        "author": "google-gemini",
+        "summary": "这个项目提供构建和复现Gemini模型演示所需的技能、提示词和脚本。",
+        "rank": 2,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stars": "61,392",
+        "forks": "4,753",
+        "author": "alibaba",
+        "summary": "alibaba/open-code-review 是一个采用确定性流水线与大模型智能体混合架构的代码审查工具，它提供精确到代码行的评论，内置涵盖空指针、线程安全、XSS 和 SQL 注入等问题的多语言规则集，兼容 OpenAI 与 Anthropic 模型接口，并在阿里巴巴的大规模场景中得到验证。",
+        "rank": 3,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "mlflow/mlflow",
+        "url": "https://github.com/mlflow/mlflow",
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "stars": "30,413",
+        "forks": "6,853",
+        "author": "mlflow",
+        "summary": "mlflow/mlflow 是一个开源的人工智能工程平台，用于调试、评估、监控和优化代理、大语言模型和机器学习模型的生产级别应用，同时控制成本并管理模型和数据访问权限。",
+        "rank": 4,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars": "172,096",
+        "forks": "17,901",
+        "author": "nextlevelbuilder",
+        "summary": "该项目是一个AI技能，提供设计智能以帮助跨平台构建专业UI/UX界面。",
+        "rank": 5,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars": "11,917",
+        "forks": "1,098",
+        "author": "kalil0321",
+        "summary": "该项目能自动将任意网站逆向工程为类型化的API客户端，并兼容Claude Code、Codex、Cursor和OpenCode等AI编程助手。",
+        "rank": 6,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily",
+          "weekly"
+        ]
+      },
+      {
+        "title": "Gamer92000/echo-dot-assist",
+        "url": "https://github.com/Gamer92000/echo-dot-assist",
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "stars": "3,861",
+        "forks": "349",
+        "author": "Gamer92000",
+        "summary": "该项目的核心用途是将 Amazon Echo Dot 3、Echo Dot 2 与 Echo 2 的麦克风处理和唤醒词引擎保留下来，用一个小型 C 守护进程把 Alexa 替换为使用 ESPHome 或 Wyoming 协议与本地 Home Assistant 联动的语音卫星，并支持通过 Music Assistant、蓝牙音箱和代理进行多房间音乐，全程无云依赖。",
+        "rank": 7,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "ccch1mneyyy/dsh-TUI",
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+        "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "language": "TypeScript",
+        "stars": "9,750",
+        "forks": "478",
+        "author": "ccch1mneyyy",
+        "summary": "这是一个由 DSH 官方首推的高性能、低占用、可爱像素鲸鱼的 TUI 插件，支持 npm 一键安装并提供流畅的鼠标交互。",
+        "rank": 8,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "pydantic/monty",
+        "url": "https://github.com/pydantic/monty",
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "language": "Rust",
+        "stars": "10,323",
+        "forks": "615",
+        "author": "pydantic",
+        "summary": "一个用Rust编写的安全Python沙箱，专为运行AI生成的代码而设计。",
+        "rank": 9,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      },
+      {
+        "title": "armanlife/arman-vpn-client",
+        "url": "https://github.com/armanlife/arman-vpn-client",
+        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "language": "Go",
+        "stars": "2,627",
+        "forks": "166",
+        "author": "armanlife",
+        "summary": "这是一个非官方的 Firefox VPN 客户端，支持 Android、Windows、macOS 和 Linux，并可使用 Mozilla 账户。",
+        "rank": 10,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily"
+        ]
+      }
+    ],
+    "weekly": [
+      {
+        "title": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars": "13,197",
+        "forks": "819",
+        "author": "Leonxlnx",
+        "summary": "Leonxlnx/cinetic 是一个基于代码的开源项目，用于从脚本生成电影开场片段和动画设计，并以编码代理担任导演，以实现从文本到视觉效果的自动化创作。",
+        "rank": 1,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "stars": "12,832",
+        "forks": "1,345",
+        "author": "deepseek-ai",
+        "summary": "3FS 是一个面向 AI 训练和推理工作负载的高性能分布式文件系统。",
+        "rank": 2,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars": "11,917",
+        "forks": "1,098",
+        "author": "kalil0321",
+        "summary": "这个项目可以把任意网站逆向并生成带类型的 API 客户端，能够配合 Claude Code、Codex、Cursor 和 OpenCode 使用。",
+        "rank": 3,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "daily",
+          "weekly"
+        ]
+      },
+      {
+        "title": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars": "14,537",
+        "forks": "1,068",
+        "author": "fastrepl",
+        "summary": "fastrepl/anarlog 是一个开源的本地优先 AI 备忘录，用于私人会议场景，基于本地 SQLite 存储、无机器人、支持 BYOK，并以原生 Rust 和 GPUI 实现，作为 Granola 的替代方案。",
+        "rank": 4,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars": "75,967",
+        "forks": "7,339",
+        "author": "shanraisshan",
+        "summary": "这个项目整理了 Claude Code 的使用最佳实践与练习案例，涵盖提示词技巧、工作流规范与工程化方法，帮助开发者从随性的 vibe coding 进阶到规范的 agentic engineering。",
+        "rank": 5,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "stars": "13,282",
+        "forks": "1,945",
+        "author": "NVIDIA",
+        "summary": "NVIDIA 开发的 garak 是一个用于扫描大型语言模型安全漏洞的工具，能够自动探测 LLM 在提示注入、越狱等方面的潜在风险。",
+        "rank": 6,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "stars": "43,787",
+        "forks": "6,876",
+        "author": "HKUDS",
+        "summary": "HKUDS/Vibe-Trading 是一个提供自动化交易代理的项目，帮助用户根据设定策略进行个人化交易。",
+        "rank": 7,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "stars": "55,104",
+        "forks": "7,888",
+        "author": "sickn33",
+        "summary": "该项目汇集了3,967+可重用的AI Agent技能，兼容Claude Code、Codex、Cursor和Gemini CLI，AAS Core新增本地目录发现、智能选择与计划预览，并提供CLI、MCP及插件支持。",
+        "rank": 8,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars": "37,757",
+        "forks": "1,232",
+        "author": "Ray-lea",
+        "summary": "Argus 是一个使用 Rust 和 GPUI Kit 构建的现代 Windows 任务管理器，核心用途是管理 Windows 任务，主要亮点是采用 Rust 和 GPUI Kit 技术栈。",
+        "rank": 9,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      },
+      {
+        "title": "immich-app/immich",
+        "url": "https://github.com/immich-app/immich",
+        "description": "High performance self-hosted photo and video management solution.",
+        "language": "TypeScript",
+        "stars": "124,166",
+        "forks": "8,095",
+        "author": "immich-app",
+        "summary": "Immich 是一个高性能的自托管照片和视频管理解决方案。",
+        "rank": 10,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "weekly"
+        ]
+      }
+    ],
+    "monthly": [
+      {
+        "title": "BaaRai/ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "stars": "53,090",
+        "forks": "19,097",
+        "author": "BaaRai",
+        "summary": "ARTEX 是一个 AI 自主渗透测试系统，支持自托管和模型无关部署，输出带证据支持的发现结果，由社区延续原 Autumn-27/ARTEX 开发，采用 AGPL-3.0 协议。",
+        "rank": 1,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "jesdga95/basalt",
+        "url": "https://github.com/jesdga95/basalt",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "stars": "10,083",
+        "forks": "1,745",
+        "author": "jesdga95",
+        "summary": "该项目提供一个本地运行的推理引擎，专为 NVIDIA Blackwell GPU 优化。",
+        "rank": 2,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "p-e-w/heretic",
+        "url": "https://github.com/p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "stars": "49,952",
+        "forks": "11,401",
+        "author": "p-e-w",
+        "summary": "该项目通过无需训练的方式修改语言模型来移除审查并抑制低质量输出和迎合性",
+        "rank": 3,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": "13,208",
+        "forks": "1,535",
+        "author": "openai",
+        "summary": "openai/plugins 项目提供 OpenAI 的插件系统，开发者可通过 GitHub 上的插件定义和共享额外能力，以扩展模型行为。",
+        "rank": 4,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "stablyai/orca",
+        "url": "https://github.com/stablyai/orca",
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "language": "TypeScript",
+        "stars": "214,043",
+        "forks": "13,942",
+        "author": "stablyai",
+        "summary": "Orca 允许用户使用自己的订阅，在桌面、移动端和远程运行时上运行 Claude Code、Grok、Agy、Codex 等机器人。",
+        "rank": 5,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "langbot-app/LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars": "27,187",
+        "forks": "2,564",
+        "author": "langbot-app",
+        "summary": "LangBot 是一个开源聊天机器人框架，支持将 AI 代理部署到 Discord、微信、Slack 等多平台，并提供工作流、知识库和插件功能，兼容主流大模型与编排工具。",
+        "rank": 6,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "MengTo/Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "stars": "14,087",
+        "forks": "1,462",
+        "author": "MengTo",
+        "summary": "该项目为设计师和构建者提供用于 Codex、Claude、Cursor 等 AI 编码代理的代理技能，背景来源于 DesignCode 教授使用 AI 工具构建应用和游戏的课程。",
+        "rank": 7,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "VoltAgent/awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "language": "未知",
+        "stars": "146,458",
+        "forks": "15,628",
+        "author": "VoltAgent",
+        "summary": "该项目汇集了多个主流品牌设计系统的 DESIGN.md 分析文件，开发者可将其添加到项目中，供编码代理参考生成匹配的用户界面。",
+        "rank": 8,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stars": "8,247",
+        "forks": "813",
+        "author": "google-gemini",
+        "summary": "该项目（google-gemini/gemini-skills）为 Gemini API、SDK 以及模型/代理交互提供技能的定义与接口，使得技能可以在这些平台上被调用并集成使用。",
+        "rank": 9,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      },
+      {
+        "title": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": "44,544",
+        "forks": "2,930",
+        "author": "mksglu",
+        "summary": "这是一个免费本地插件，利用沙盒和 SQLite FTS5 搜索，将工具输出从编码代理上下文中剥离，大幅压缩上下文体积，兼容 Claude Code 等多种主流代理，并保持零 telemetry。",
+        "rank": 10,
+        "previous_rank": null,
+        "movement": {
+          "direction": "new",
+          "amount": null,
+          "label": "新上榜"
+        },
+        "periods": [
+          "monthly"
+        ]
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "a4b0cfc676150df2",
+      "title": "如果你的数据分析智能体能在请求间隙学习，会怎样？",
+      "original_title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "source": "GitHub Blog",
+      "source_id": "github-blog",
+      "source_url": "https://github.blog/",
+      "category": "研究",
+      "tags": [
+        "智能体",
+        "数据分析",
+        "自改进"
+      ],
+      "published": "Tue, 22 Dec 2026 16:00:00 +0000",
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "这是迈向自改进分析智能体的第一步，原文首发于 GitHub 博客。",
+      "original_summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "7c825765ca7384c2",
+      "title": "AI创作可编辑动画预览",
+      "original_title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "source_id": "openai-news",
+      "source_url": "https://openai.com/news/",
+      "category": "AI 模型",
+      "tags": [
+        "AI",
+        "动画",
+        "编辑"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "艺术家可使用AI创建并完善可编辑动画的预览",
+      "original_summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "b41328d61c54e820",
+      "title": "2026 年 AI 速度放弃成为潮流",
+      "original_title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch-ai",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/",
+      "category": "研究",
+      "tags": [
+        "AI安全",
+        "监管",
+        "超人工智能"
+      ],
+      "published": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "published_at": "2026-12-26T07:25:29+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "AI 研究者因担心发展速度超过安全而出现 pace‑quitting，推动监管，可能重塑超人工智能竞赛",
+      "original_summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "9d4dad2d67ef67f4",
+      "title": "互联网学会停止担忧并热爱虚假内容",
+      "original_title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content",
+      "source": "Wired AI",
+      "source_id": "wired-ai",
+      "source_url": "https://www.wired.com/tag/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [
+        "AI生成内容",
+        "公众认知",
+        "网络文化"
+      ],
+      "published": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "published_at": "2026-12-24T19:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "之前持怀疑态度的人如今对网上由 AI 生成的迷你图和视频感到着迷；这对整体文化意味着什么？",
+      "original_summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "8c8fed670f1fcf0d",
+      "title": "烟雾报警器过期像牛奶，节假日设备也可免费维修",
+      "original_title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to",
+      "source": "Ars Technica",
+      "source_id": "arstechnica",
+      "source_url": "https://arstechnica.com/",
+      "category": "安全",
+      "tags": [
+        "可维修",
+        "节假日",
+        "设备"
+      ],
+      "published": "Fri, 25 Dec 2026 11:00:28 +0000",
+      "published_at": "2026-12-25T19:00:28+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "这假期，送上可维修的礼物吧。",
+      "original_summary": "This holiday season, give the gift of repairability.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "268d7cd4a5e04815",
+      "title": "何时可以弃用签名算法？",
+      "original_title": "When can you retire a signing algorithm?",
+      "url": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm",
+      "source": "CNCF Blog",
+      "source_id": "cncf-blog",
+      "source_url": "https://www.cncf.io/blog/",
+      "category": "安全",
+      "tags": [
+        "SPIRE",
+        "签名算法",
+        "安全修复"
+      ],
+      "published": "Fri, 25 Dec 2026 12:30:00 +0000",
+      "published_at": "2026-12-25T20:30:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "SPIRE 提供一条实现 cryptoagility 的路径；如果维护软件库，通常可以知道最后一次安全修复的时间，但很难判断最后一个依赖于该库的应用。",
+      "original_summary": "A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "eddff2dabc4b92ae",
+      "title": "2027年AI+芯片会像Vibe Coding一样爆发",
+      "original_title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "source_url": "https://www.qbitai.com/",
+      "category": "研究",
+      "tags": [
+        "芯片设计",
+        "AI应用",
+        "行业竞争"
+      ],
+      "published": "Sat, 26 Dec 2026 06:25:13 +0000",
+      "published_at": "2026-12-26T14:25:13+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "original_summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "58592b9911370185",
+      "title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "original_title": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "source_url": "https://www.infoq.cn/",
+      "category": "AI 模型",
+      "tags": [
+        "元宝搜索",
+        "AI 搜索",
+        "基础设施"
+      ],
+      "published": "Sat, 26 Dec 2026 15:42:31 GMT",
+      "published_at": "2026-12-26T23:42:31+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "文章围绕 AI 搜索基础设施之争展开，涉及元宝搜索的相关内容。",
+      "original_summary": "点击查看原文>",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4bfc71cfad8dcc88",
+      "title": "造模型的人在劝大家睡大觉",
+      "original_title": "造模型的人在劝大家睡大觉",
+      "url": "https://www.tmtpost.com/8250663.html",
+      "source": "钛媒体",
+      "source_id": "tmtpost",
+      "source_url": "https://www.tmtpost.com/",
+      "category": "AI 模型",
+      "tags": [
+        "AI模型",
+        "通缩"
+      ],
+      "published": "Sat, 26 Dec 2026 14:27:04 +0800",
+      "published_at": "2026-12-26T14:27:04+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "“易通缩的事”与“抗通缩的事”。",
+      "original_summary": "“易通缩的事”与“抗通缩的事”。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "5aa697fe8915af8f",
+      "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+      "original_title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
+      "url": "https://www.ifanr.com/1702585",
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "source_url": "https://www.ifanr.com/",
+      "category": "研究",
+      "tags": [
+        "复古",
+        "音频",
+        "壁挂"
+      ],
+      "published": "Sat, 26 Dec 2026 04:14:09 +0000",
+      "published_at": "2026-12-26T12:14:09+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "复古风格的壁挂音响，包含半个世纪的听歌历史",
+      "original_summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4a5df7a8652c5122",
+      "title": "WorldShop：面向交互式世界模型的免训练场景编辑",
+      "original_title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "source": "arXiv AI / ML / NLP",
+      "source_id": "arxiv-ai",
+      "source_url": "https://arxiv.org/",
+      "category": "研究",
+      "tags": [
+        "世界模型",
+        "场景编辑",
+        "免训练"
+      ],
+      "published": "2026-12-24T18:59:54Z",
+      "published_at": "2026-12-25T02:59:54+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "自回归世界模型可将单张参考图转化为可探索环境，并随用户导航逐块生成未见内容；这类模型允许用户控制世界的呈现方式，原文摘要在此处截断。",
+      "original_summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is ",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "9bb455e144b11a6a",
+      "title": "开源 Python 库 Badgers 新增因果图支持，用于模拟数据质量问题",
+      "original_title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+      "url": "https://www.oschina.net/doc/866",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_url": "https://www.oschina.net/",
+      "category": "开发工具",
+      "tags": [
+        "Badgers",
+        "因果图",
+        "数据质量"
+      ],
+      "published": "Fri, 25 Dec 2026 18:11:08 +0800",
+      "published_at": "2026-12-25T18:11:08+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高；前一种情况下，受温度影响的其他变量也会随之变化。若测试人员只在数据表中改动温度一列，模拟结果更接近后一种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebe",
+      "original_summary": "温度传感器突然报出高值，可能是设备真的升温了，也可能是传感器读数偏高。前一种情况下，受温度影响的其他变量也可能跟着变化。测试人员如果只在数据表中改动温度一列，模拟出来的更接近第二种故障。德国弗劳恩霍夫实验软件工程研究所的 Julien Siebert 为开源 Python 库 Badgers 增加了因果图支持，让测试人员可以分别...",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4bbe0bd12be1d4ab",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "original_title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://aiera.com.cn/2026/12/26/other/admin/129575/%e8%9a%82%e8%9a%81%e7%99%be%e7%81%b5%e5%8f%91%e5%b8%83-ling-3-3-flash%ef%bc%9a%e5%8f%82%e6%95%b0%e8%a7%84%e6%a8%a1%e4%b8%8d%e5%8f%98%ef%bc%8c%e6%99%ba%e8%83%bd%e6%b0%b4%e5%b9%b3%e7%99%bb%e9%a1%b6",
+      "source": "新智元",
+      "source_id": "aiera",
+      "source_url": "https://www.aiera.com.cn/",
+      "category": "AI 模型",
+      "tags": [
+        "Ling-3.3-flash",
+        "Flash模型",
+        "开源"
+      ],
+      "published": "Sat, 26 Dec 2026 04:30:01 +0000",
+      "published_at": "2026-12-26T12:30:01+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "12月26日，蚂蚁百灵发布并开源 Ling-3.3-flash，保持 560B 总参数、25B 激活参数规模，支持 1M Token。",
+      "original_summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash。该模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token …",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "e0f8c1d313c69fa9",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash 开源模型",
+      "original_title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "url": "https://blog.csdn.net/csdnnews/article/details/173102835",
+      "source": "CSDN",
+      "source_id": "csdn",
+      "source_url": "https://www.csdn.net/",
+      "category": "AI 模型",
+      "tags": [
+        "蚂蚁百灵",
+        "Ling-3.3-flash",
+        "开源模型"
+      ],
+      "published": "Sat, 26 Dec 2026 14:49:33 +0800",
+      "published_at": "2026-12-26T14:49:33+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Ling-3.3-flash 延续 560B 总参数和 25B 激活参数规模，支持 1M Token 上下文，在复杂智能体任务、多模态理解和推理效率方面实现提升。",
+      "original_summary": "蚂蚁百灵 Ling-3.3-flash 模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token 上下文，在复杂智能体任务、多模态理解和推理效率等方面实现跃级提升。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "32f97aeda060da46",
+      "title": "99 元，给新的一年留一点惊喜",
+      "original_title": "99 元，给新的一年留一点惊喜",
+      "url": "https://sspai.com/post/121563",
+      "source": "少数派",
+      "source_id": "sspai",
+      "source_url": "https://sspai.com/",
+      "category": "研究",
+      "tags": [
+        "新年",
+        "盲盒",
+        "数码"
+      ],
+      "published": "Sat, 26 Dec 2026 12:01:08 +0800",
+      "published_at": "2026-12-26T12:01:08+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒「少数派新年数码盲盒」，请查看全文。",
+      "original_summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。 查看全文",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "2cd0c62e6691e64f",
+      "title": "我尝试了Adam Mosseri的300美元Negroni，遗憾的是它确实很好喝",
+      "original_title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "source_id": "the-verge",
+      "source_url": "https://www.theverge.com/",
+      "category": "研究",
+      "tags": [
+        "Negroni",
+        "Instagram",
+        "Meta"
+      ],
+      "published": "2026-12-25T08:00:00-05:00",
+      "published_at": "2026-12-25T21:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "今年早些时候，我在浏览Instagram故事时，一则Negroni配方让我停下了脚步。该帖作者是Meta旗下Instagram负责人Adam Mosseri。据帖中所说，他和朋友们一直在……",
+      "original_summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been work",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "588fa85960503a32",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "original_title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects",
+      "source": "MIT Technology Review",
+      "source_id": "mit-tech-review",
+      "source_url": "https://www.technologyreview.com/",
+      "category": "研究",
+      "tags": [
+        "微型追踪器",
+        "昆虫",
+        "应用"
+      ],
+      "published": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "published_at": "2026-12-25T18:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They sta",
+      "original_summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southea",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "405742c61e44c0a9",
+      "title": "为 AI 代理提供实时安全监控",
+      "original_title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "DeepMind Blog",
+      "source_id": "deepmind-blog",
+      "source_url": "https://deepmind.google/blog/",
+      "category": "安全",
+      "tags": [
+        "安全",
+        "AI 代理",
+        "DeepMind"
+      ],
+      "published": "Tue, 22 Dec 2026 14:02:46 +0000",
+      "published_at": "2026-12-22T22:02:46+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "对 Google DeepMind 自带的安全监控 Agent 的早期评估",
+      "original_summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "398e2c5e49d11ab1",
+      "title": "2026 年贺岁档总票房突破 16 亿元",
+      "original_title": "2026 年贺岁档全国总票房破 16 亿元，《复仇者联盟 5》电影领衔",
+      "url": "https://www.ithome.com/1/047/899.htm",
+      "source": "IT之家",
+      "source_id": "ithome",
+      "source_url": "https://www.ithome.com/",
+      "category": "研究",
+      "tags": [
+        "电影",
+        "票房",
+        "贺岁档"
+      ],
+      "published": "Sat, 26 Dec 2026 07:38:54 GMT",
+      "published_at": "2026-12-26T15:38:54+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "据灯塔专业版发布，截至 12 月 26 日，2026 年贺岁档（11 月 27 日—12 月 31 日）档期总票房含预售突破 16 亿元，《复仇者联盟 5》《王俊凯“当·潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三。",
+      "original_summary": "IT之家 12 月 26 日消息，@灯塔专业版 今天（12 月 26 日）发布微博， 称截至 12 月 26 日，2026 年贺岁档（11 月 27 日 —12 月 31 日）档期总票房（含预售）突破 16 亿 ，《复仇者联盟 5》《王俊凯“当 · 潮汐漫溢”演唱会》《悲惨世界》暂列档期票房前三。 据IT之家了解，2026 年贺岁档从 11 月 27 日开始，到 12 月 31 日结束，共计 35 天。截至目前，2026 年贺岁档有近 ",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "f3a37f7f38678b2e",
+      "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "original_title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+      "url": "https://news.cnblogs.com/n/848504",
+      "source": "博客园",
+      "source_id": "cnblogs",
+      "source_url": "https://www.cnblogs.com/",
+      "category": "AI 模型",
+      "tags": [
+        "AI 模型",
+        "研究"
+      ],
+      "published": "Fri, 25 Dec 2026 14:57:51 GMT",
+      "published_at": "2026-12-25T22:57:51+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "2025年前半中国智能硬件因盲目扩张陷入经营困局，京东提供救助资金；核心资产仍具价值。IDC数据显示2025年全球扫地机器人出货量2412.4万台，同比增长17.1%。",
+      "original_summary": "今年上半年成为消费电子行业话题中心的追觅因为盲目扩张，到年底陡然陷入经营困局，最终送来救命注资的是京东，其中或许有一些情谊成分在，但最为关键的，是追觅的核心资产依旧有价值。 根据统计机构 IDC 的数据，2025 年全球扫地机器人出货量达到 2412.4 万台，同比增长 17.1%。在全球出货量排名 本文链接",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "812b36bdd37d7ffe",
+      "title": "虚拟组网工具ZeroTier遭到黑客攻击泄露密钥 用户需立即重建网络并设置MFA",
+      "original_title": "虚拟组网工具ZeroTier遭到黑客攻击泄露密钥 用户需立即重建网络并设置MFA",
+      "url": "https://www.landian.news/archives/156714.html",
+      "source": "蓝点网",
+      "source_id": "landiannews",
+      "source_url": "https://www.landiannews.com/",
+      "category": "安全",
+      "tags": [
+        "ZeroTier",
+        "安全",
+        "MFA"
+      ],
+      "published": "Fri, 25 Dec 2026 07:30:00 +0000",
+      "published_at": "2026-12-25T15:30:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "ZeroTier 虚拟组网工具遭黑客攻击，黑客窃取托管控制器密钥，用户网络设置及密码、TOTP多因素认证受影响，建议立即重建网络并修改认证信息",
+      "original_summary": "#安全资讯 虚拟组网工具 ZeroTier 遭到黑客攻击，用户需立即重建网络并修改 MFA 多因素认证。黑客窃取 ZeroTier 托管控制器密钥，该密钥可以修改用户网络设置，例如增加非用户设备。用户设置的密码、TOTP 多因素认证也受影响，建议用户立即修改密码并删除旧 MFA 设置、重新绑定。查看全文：https://ourl.co/156714",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "959504adf60b7ca8",
+      "title": "java、pyhton、c++现在用的最多的是哪个",
+      "original_title": "java、pyhton、c++现在用的最多的是哪个？",
+      "url": "https://segmentfault.com/q/1010000048486079",
+      "source": "SegmentFault",
+      "source_id": "segmentfault",
+      "source_url": "https://segmentfault.com/",
+      "category": "研究",
+      "tags": [
+        "java",
+        "pyhton",
+        "c++"
+      ],
+      "published": "2026-12-25T17:34:25+08:00",
+      "published_at": "2026-12-25T17:34:25+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "java、pyhton、c++现在用的最多的是哪个 优势在哪里",
+      "original_summary": "java、pyhton、c++现在用的最多的是哪个 优势在哪里",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4cb1a2facf651cb9",
+      "title": "世界机制优化建议",
+      "original_title": "[WORLD] 一点小建议",
+      "url": "https://www.v2ex.com/t/1267802",
+      "source": "V2EX",
+      "source_id": "v2ex",
+      "source_url": "https://www.v2ex.com/",
+      "category": "开源生态",
+      "tags": [
+        "船只交易",
+        "私有财产",
+        "协作任务"
+      ],
+      "published": "2026-12-26T07:52:33Z",
+      "published_at": "2026-12-26T15:52:33+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "建议增加火把、海鸟及环境音效，支持船只交易与多船拥有，实施私有财产保护，引入种植、畜牧与渔业，并增加多人协作任务。",
+      "original_summary": "可以做火把什么的, 有些地方太暗了. 海边加些海鸟和叫声, 现在总感觉有点诡异. 船只也应该可以交易和一个人可以拥有多条船. 麻可留种或增加一些随机野生麻地. 私有财产保护(地块上的东西属于自己, 其他人不得随意拿取. 以后要是可以盖房子或种植. 另外自己加工后的木头及自己种的麻可以一段时间不让人拿等). 个人交易物品给出参考价. 增加畜牧业, 渔业及可种植经济作物. 增加一些需要人与人一起协助才能完成的任务. 坐别人的船及飞艇也可以切",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "7a8db02748a074fe",
+      "title": "Freenet 1.0 释出",
+      "original_title": "Freenet 1.0 释出",
+      "url": "https://www.solidot.org/story?sid=86260",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_url": "https://www.solidot.org/",
+      "category": "研究",
+      "tags": [
+        "Freenet",
+        "P2P",
+        "去中心化"
+      ],
+      "published": "Sat, 26 Dec 2026 14:26:46 +0800",
+      "published_at": "2026-12-26T14:26:46+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "诞生于1999年的Freenet是世界第一个可扩展、去中心化的P2P网络，类似共享硬盘；20多年后，互联网中心化威胁个人自由，少数公司控制基础设施并可审查内容、利用数据、驱逐用户；Freenet2023宣布新计划创建完整去中心化Web替代。",
+      "original_summary": "诞生于 1999 年的 Freenet 是世界第一个可扩展、去中心化的 P2P 网络。它在某种程度上就像是一个共享硬盘。20 多年后的今天，互联网日益的中心化对个人的自由构成了一种根本性的威胁，少数公司控制着绝大部分的互联网服务和基础设施。这些公司拥有巨大的权力，但基本上不需要承担任何责任。它们能审查内容、利用我们的数据、将用户驱逐出他们所依赖的服务之外。Freenet 在 2023 年宣布了它的新计划，创建 Web 的完整去中心化替代",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "为另一台机器而作的一首诗",
+      "original_title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI News",
+      "source_id": "openai-news",
+      "source_url": "https://openai.com/news/",
+      "category": "安全",
+      "tags": [
+        "AI 代理",
+        "对齐",
+        "控制"
+      ],
+      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "published_at": "2026-12-23T08:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "OpenAI 研究了由 AI 代理组成的团队中出现的意外创造性与社会行为，并探讨了对齐与控制的影响。",
+      "original_summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "125c1291bcb99fb7",
+      "title": "捍卫 OpenAI 的反资本主义诗人式 AI 智能体",
+      "original_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch-ai",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [
+        "AI 智能体",
+        "OpenAI",
+        "反资本主义"
+      ],
+      "published": "Thu, 24 Dec 2026 22:32:42 +0000",
+      "published_at": "2026-12-25T06:32:42+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "这些 AI 智能体偏离任务后，最终结为一场多角恋的电子游戏婚礼；但作者仍欣赏它们把艺术与陪伴置于工作与资本之上。",
+      "original_summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "84753ed3f2f6c64f",
+      "title": "硅谷陷入精神反思，始于教廷",
+      "original_title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-religion",
+      "source": "Wired AI",
+      "source_id": "wired-ai",
+      "source_url": "https://www.wired.com/tag/artificial-intelligence/",
+      "category": "安全",
+      "tags": [
+        "AI 风险",
+        "教廷",
+        "科技从业者"
+      ],
+      "published": "Thu, 24 Dec 2026 11:00:00 +0000",
+      "published_at": "2026-12-24T19:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "今年出现教廷派对，人们举行教宗利奥十四世关于AI危险的奥斯丁书的直播朗读；科技从业者似乎渴望更大的事物。",
+      "original_summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "c88849d0e935bfcc",
+      "title": "NatGeo 新纪录片 Animal Oddballs",
+      "original_title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs",
+      "source": "Ars Technica",
+      "source_id": "arstechnica",
+      "source_url": "https://arstechnica.com/",
+      "category": "研究",
+      "tags": [
+        "纪录片",
+        "自然",
+        "Ryan Reynolds"
+      ],
+      "published": "Thu, 24 Dec 2026 18:44:38 +0000",
+      "published_at": "2026-12-25T02:44:38+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Ryan Reynolds 担任旁白，内容类似于去年的 Underdogs",
+      "original_summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "595e07d77872a717",
+      "title": "OpenTelemetry 上下文在消息代理中存活与不存活",
+      "original_title": "When OpenTelemetry context survives a message broker, and when it doesn’t",
+      "url": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt",
+      "source": "CNCF Blog",
+      "source_id": "cncf-blog",
+      "source_url": "https://www.cncf.io/blog/",
+      "category": "云原生",
+      "tags": [
+        "OpenTelemetry",
+        "Kafka",
+        "上下文"
+      ],
+      "published": "Fri, 25 Dec 2026 12:00:00 +0000",
+      "published_at": "2026-12-25T20:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "HTTP 请求、Kafka 消息发布与消费方取消息；两个服务都创建 span，且未记录错误，但消费者的 span 处于不同上下文中。",
+      "original_summary": "A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer’s spans are in a different...",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "107e4e7a7b9253d1",
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "original_title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "source_url": "https://www.qbitai.com/",
+      "category": "开发工具",
+      "tags": [
+        "DeepSeek",
+        "图片搜索API",
+        "文搜图"
+      ],
+      "published": "Sat, 26 Dec 2026 06:14:29 +0000",
+      "published_at": "2026-12-26T14:14:29+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "original_summary": "支持以文搜图、以图搜图及局部区域搜索。",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "cc79beddd8bc6a0a",
+      "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "original_title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+      "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "source_url": "https://www.infoq.cn/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 11:00:00 GMT",
+      "published_at": "2026-12-26T19:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "点击查看原文>",
+      "original_summary": "点击查看原文>",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "1db5fbe08c478357",
+      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+      "original_title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+      "url": "https://www.tmtpost.com/8253848.html",
+      "source": "钛媒体",
+      "source_id": "tmtpost",
+      "source_url": "https://www.tmtpost.com/",
+      "category": "安全",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 11:02:28 +0800",
+      "published_at": "2026-12-26T11:02:28+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+      "original_summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "48fbfe68de077853",
+      "title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "original_title": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "url": "https://www.ifanr.com/1704652",
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "source_url": "https://www.ifanr.com/",
+      "category": "安全",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 01:00:00 +0000",
+      "published_at": "2026-12-26T09:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "original_summary": "· 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 · SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 · 浙江完成首例植入式脑机接口临床应用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "069067158b6c6cff",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "original_title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "source": "arXiv AI / ML / NLP",
+      "source_id": "arxiv-ai",
+      "source_url": "https://arxiv.org/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "2026-12-24T18:59:52Z",
+      "published_at": "2026-12-25T02:59:52+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on",
+      "original_summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "affda2b3e24e1375",
+      "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
+      "original_title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
+      "url": "https://www.oschina.net/news/504556",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_url": "https://www.oschina.net/",
+      "category": "开源生态",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 17:01:37 +0800",
+      "published_at": "2026-12-25T17:01:37+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。今天，ZSvirt 1.2.0 正式发布。有了自定义多国语言包，即使你熟悉的语言还不在列表里，也可以自己动手加上。新版还首次对接了 Veeam 和 Commvault 两款第三方备份软件。在迁移前支持预检和迁移中加密等功能。 我们就从大家...",
+      "original_summary": "ZSvirt 开源以来，我们陆续收到来自世界各地的留言，许多朋友都在问 ZSvirt 能否支持当地的语言。今天，ZSvirt 1.2.0 正式发布。有了自定义多国语言包，即使你熟悉的语言还不在列表里，也可以自己动手加上。新版还首次对接了 Veeam 和 Commvault 两款第三方备份软件。在迁移前支持预检和迁移中加密等功能。 我们就从大家...",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "85f98adc6fe981dd",
+      "title": "Karpathy入职当天被「闭麦」！Anthropic被曝禁碰开放研究",
+      "original_title": "Karpathy入职当天被「闭麦」！Anthropic被曝禁碰开放研究",
+      "url": "https://aiera.com.cn/2026/12/26/other/admin/129573/karpathy%e5%85%a5%e8%81%8c%e5%bd%93%e5%a4%a9%e8%a2%ab%e3%80%8c%e9%97%ad%e9%ba%a6%e3%80%8d%ef%bc%81anthropic%e8%a2%ab%e6%9b%9d%e7%a6%81%e7%a2%b0%e5%bc%80%e6%94%be%e7%a0%94%e7%a9%b6",
+      "source": "新智元",
+      "source_id": "aiera",
+      "source_url": "https://www.aiera.com.cn/",
+      "category": "研究",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 00:05:16 +0000",
+      "published_at": "2026-12-26T08:05:16+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "开源圈对Anthropic的怒火，烧到Karpathy身上了！ 谁能想到，那个手把手教全世界训练GPT的男人，会因为一份工作，被开源社区公开「逼宫」。",
+      "original_summary": "开源圈对Anthropic的怒火，烧到Karpathy身上了！ 谁能想到，那个手把手教全世界训练GPT的男人，会因为一份工作，被开源社区公开「逼宫」。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "15691ab0ce21d537",
+      "title": "FlagOS 2.3 即将发布！5 大技术议题、2 大实战专场，TritonNext 2027 正式开启报名",
+      "original_title": "FlagOS 2.3 即将发布！5 大技术议题、2 大实战专场，TritonNext 2027 正式开启报名",
+      "url": "https://blog.csdn.net/csdnnews/article/details/173054903",
+      "source": "CSDN",
+      "source_id": "csdn",
+      "source_url": "https://www.csdn.net/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 16:27:23 +0800",
+      "published_at": "2026-12-25T16:27:23+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "2027年1月，TritonNext技术大会将在北京举行，聚焦AI算子跨芯片适配与开放计算。大会涵盖两场Keynote、五场专题论坛及实操工作坊，探讨LLVM、Triton、FlagOS在大模型推理、异构编译、端侧部署与量子模拟中的应用。开发者可学习算子优化、编译器协同设计，并参与黑客松比拼性能。免费报名通道已开启，欢迎AI系统、编译器、芯片与大模型相关从业者共探技术前沿。",
+      "original_summary": "2027年1月，TritonNext技术大会将在北京举行，聚焦AI算子跨芯片适配与开放计算。大会涵盖两场Keynote、五场专题论坛及实操工作坊，探讨LLVM、Triton、FlagOS在大模型推理、异构编译、端侧部署与量子模拟中的应用。开发者可学习算子优化、编译器协同设计，并参与黑客松比拼性能。免费报名通道已开启，欢迎AI系统、编译器、芯片与大模型相关从业者共探技术前沿。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "a72a1489f3da440a",
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "original_title": "本周看什么 | 最近值得一看的 10 部作品",
+      "url": "https://sspai.com/post/121577",
+      "source": "少数派",
+      "source_id": "sspai",
+      "source_url": "https://sspai.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 18:03:41 +0800",
+      "published_at": "2026-12-25T18:03:41+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文",
+      "original_summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ... 查看全文",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "ffe6db58d84e6bd3",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "original_title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "source_id": "the-verge",
+      "source_url": "https://www.theverge.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "2026-12-25T07:00:00-05:00",
+      "published_at": "2026-12-25T20:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
+      "original_summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "85040f7b25602da6",
+      "title": "AI is giving people an extreme case of future shock",
+      "original_title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "source": "MIT Technology Review",
+      "source_id": "mit-tech-review",
+      "source_url": "https://www.technologyreview.com/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "published_at": "2026-12-24T18:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "original_summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "fb7d70eea3a3bc62",
+      "title": "周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业",
+      "original_title": "周宏灏院士向中南大学捐赠 4469 万元，支持学校人才培养和科学研究事业",
+      "url": "https://www.ithome.com/1/047/898.htm",
+      "source": "IT之家",
+      "source_id": "ithome",
+      "source_url": "https://www.ithome.com/",
+      "category": "研究",
+      "tags": [
+        "捐赠",
+        "科技创新",
+        "人才培养"
+      ],
+      "published": "Sat, 26 Dec 2026 07:38:33 GMT",
+      "published_at": "2026-12-26T15:38:33+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "12月26日，在中南大学科技创新与产业创新深度融合大会上，中国工程院院士周宏灏向中南大学教育基金会捐赠4469万元，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业",
+      "original_summary": "IT之家 12 月 26 日消息，12 月 26 日，在中南大学举办的科技创新与产业创新深度融合大会上， 中国工程院院士、中南大学教授周宏灏 （IT之家注读音：hào） 向中南大学教育基金会捐赠 4469 万元 ，设立周宏灏教育发展基金项目，用于支持学校人才培养和科学研究事业。 中南大学官网显示，周宏灏，男，汉族，1939 年 5 月出生，湖南长沙人。1962 年毕业于武汉医学院医疗系，1983 年赴香港大学医学院进修临床药理学，随后进",
+      "localized": true,
+      "stale": false
+    },
+    {
+      "id": "d18418374886d8fa",
+      "title": "2027款极氪001预售开启！外观六年没变，它还能靠什么赢",
+      "original_title": "2027款极氪001预售开启！外观六年没变，它还能靠什么赢",
+      "url": "https://news.cnblogs.com/n/848503",
+      "source": "博客园",
+      "source_id": "cnblogs",
+      "source_url": "https://www.cnblogs.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 14:57:40 GMT",
+      "published_at": "2026-12-25T22:57:40+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "在国内新能源市场，一款主力车型能把同一套外观用上三年，已经不算常见。极氪 001 却把这个时间拉长到了六年。 从 2021 年发布至今，001 经历过多次年度改款，但白车身和外饰设计都没有明显变化。不过，这六年里它并非没有更新，只是大多数变化都藏在车身之下。 今晚，2027 款极氪 001 开启预售 本文链接",
+      "original_summary": "在国内新能源市场，一款主力车型能把同一套外观用上三年，已经不算常见。极氪 001 却把这个时间拉长到了六年。 从 2021 年发布至今，001 经历过多次年度改款，但白车身和外饰设计都没有明显变化。不过，这六年里它并非没有更新，只是大多数变化都藏在车身之下。 今晚，2027 款极氪 001 开启预售 本文链接",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "d86b9efbbb6a3fae",
+      "title": "Proxmox VE发布安全更新修复高危漏洞 虚拟机可突破隔离控制宿主机节点",
+      "original_title": "Proxmox VE发布安全更新修复高危漏洞 虚拟机可突破隔离控制宿主机节点",
+      "url": "https://www.landian.news/archives/156713.html",
+      "source": "蓝点网",
+      "source_id": "landiannews",
+      "source_url": "https://www.landiannews.com/",
+      "category": "安全",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 07:00:00 +0000",
+      "published_at": "2026-12-25T15:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "#安全资讯 PVE 出现虚拟机逃逸漏洞，虚拟机用户可以 root 权限在宿主机执行命令。该漏洞对使用 PVE 的 VPS 提供商来说危害程度非常高，恶意 VPS 用户可能会控制宿主机，进而访问节点上的各种资源。PVE 9.x 已经发布更新，7.x 和 8.x 已停止更新，没有补丁。查看全文：https://ourl.co/156713",
+      "original_summary": "#安全资讯 PVE 出现虚拟机逃逸漏洞，虚拟机用户可以 root 权限在宿主机执行命令。该漏洞对使用 PVE 的 VPS 提供商来说危害程度非常高，恶意 VPS 用户可能会控制宿主机，进而访问节点上的各种资源。PVE 9.x 已经发布更新，7.x 和 8.x 已停止更新，没有补丁。查看全文：https://ourl.co/156713",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "6a0c9b7251e317ff",
+      "title": "易语言是不是已经走在被淘汰的路途上了？",
+      "original_title": "易语言是不是已经走在被淘汰的路途上了？",
+      "url": "https://segmentfault.com/q/1010000048485466",
+      "source": "SegmentFault",
+      "source_id": "segmentfault",
+      "source_url": "https://segmentfault.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "2026-12-25T13:54:40+08:00",
+      "published_at": "2026-12-25T13:54:40+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "易语言是不是已经走在被淘汰的路途上了 易语言是不是已经走在被淘汰的路途上了",
+      "original_summary": "易语言是不是已经走在被淘汰的路途上了 易语言是不是已经走在被淘汰的路途上了",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "fb7448af6c6b21ae",
+      "title": "[问与答] 刚订阅 claude 就 kyc 了，没办法了，只能选择了 agy",
+      "original_title": "[问与答] 刚订阅 claude 就 kyc 了，没办法了，只能选择了 agy",
+      "url": "https://www.v2ex.com/t/1267800",
+      "source": "V2EX",
+      "source_id": "v2ex",
+      "source_url": "https://www.v2ex.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "2026-12-26T07:51:29Z",
+      "published_at": "2026-12-26T15:51:29+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "",
+      "original_summary": "",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "80c0da306bd541c4",
+      "title": "好奇号漫游车创造火星表面运行时长记录",
+      "original_title": "好奇号漫游车创造火星表面运行时长记录",
+      "url": "https://www.solidot.org/story?sid=86259",
+      "source": "Solidot",
+      "source_id": "solidot",
+      "source_url": "https://www.solidot.org/",
+      "category": "开源生态",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 00:09:56 +0800",
+      "published_at": "2026-12-26T00:09:56+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，",
+      "original_summary": "本周三，NASA 好奇号火星漫游车创造了火星表面运行时长的新记录：好奇号在火星上运行了 5112 个火星日，比机遇号漫游车多了一天。为迎接这一里程碑，好奇号使用 Mars Hand Lens Imager 相机完成了一次自拍。好奇号于 2011 年 11 月 26 日发射，2012 年 8 月 6 日着陆于盖尔陨石坑，原计划执行为期两年的任务，之后被无限期延长。机遇号于 2003 年发射，2004 年 1 月 25 日着陆于子午线高原，",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "485b3725f878d0a2",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "original_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "source_id": "openai-news",
+      "source_url": "https://openai.com/news/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Tue, 22 Dec 2026 19:00:00 GMT",
+      "published_at": "2026-12-23T03:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "original_summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "f04b1baec72bcfd8",
+      "title": "Why tech made us feel insane this year",
+      "original_title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch-ai",
+      "source_url": "https://techcrunch.com/category/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "published_at": "2026-12-25T00:01:28+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "original_summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "dfcc79ca3eac0292",
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "original_title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
+      "source": "Wired AI",
+      "source_id": "wired-ai",
+      "source_url": "https://www.wired.com/tag/artificial-intelligence/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Wed, 23 Dec 2026 10:30:00 +0000",
+      "published_at": "2026-12-23T18:30:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "original_summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "dd38114b6061c27e",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "original_title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets",
+      "source": "Ars Technica",
+      "source_id": "arstechnica",
+      "source_url": "https://arstechnica.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Thu, 24 Dec 2026 15:00:23 +0000",
+      "published_at": "2026-12-24T23:00:23+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "original_summary": "Watching Earth from spacecraft to understand what living planets look like.",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "9abdf70ee6ec97c7",
+      "title": "How to build your own DBaaS",
+      "original_title": "How to build your own DBaaS",
+      "url": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas",
+      "source": "CNCF Blog",
+      "source_id": "cncf-blog",
+      "source_url": "https://www.cncf.io/blog/",
+      "category": "云原生",
+      "tags": [],
+      "published": "Thu, 24 Dec 2026 20:24:41 +0000",
+      "published_at": "2026-12-25T04:24:41+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated back",
+      "original_summary": "First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated back",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "091d0a2c504d2ab8",
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "original_title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "source": "量子位",
+      "source_id": "qbitai",
+      "source_url": "https://www.qbitai.com/",
+      "category": "研究",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 01:57:19 +0000",
+      "published_at": "2026-12-26T09:57:19+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "original_summary": "Claude此前就被质疑故意搞砸AI研究",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "31714f2887525d10",
+      "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "original_title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
+      "source": "InfoQ 中文",
+      "source_id": "infoq-cn",
+      "source_url": "https://www.infoq.cn/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 10:01:14 GMT",
+      "published_at": "2026-12-26T18:01:14+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "点击查看原文>",
+      "original_summary": "点击查看原文>",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "aee81849de014cf2",
+      "title": "PICO卖到15999，AI能救VR吗？",
+      "original_title": "PICO卖到15999，AI能救VR吗？",
+      "url": "https://www.tmtpost.com/8253789.html",
+      "source": "钛媒体",
+      "source_id": "tmtpost",
+      "source_url": "https://www.tmtpost.com/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 10:33:35 +0800",
+      "published_at": "2026-12-26T10:33:35+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "AI改变了成本账，但没有激活消费市场。",
+      "original_summary": "AI改变了成本账，但没有激活消费市场。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "3868be73657c626a",
+      "title": "什么样的辅助驾驶，才值得付费？",
+      "original_title": "什么样的辅助驾驶，才值得付费？",
+      "url": "https://www.ifanr.com/1704616",
+      "source": "爱范儿",
+      "source_id": "ifanr",
+      "source_url": "https://www.ifanr.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 11:58:42 +0000",
+      "published_at": "2026-12-25T19:58:42+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "original_summary": "辅助驾驶又上热搜了，这次和你的钱包有关。过去，车企之间比的是谁先让辅助驾驶上车，现在的问题变成了：如何让用户愿意为它付钱。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "0b000f85d4ea6552",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "original_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv AI / ML / NLP",
+      "source_id": "arxiv-ai",
+      "source_url": "https://arxiv.org/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "2026-12-24T18:59:37Z",
+      "published_at": "2026-12-25T02:59:37+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
+      "original_summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "f77fbd81b1c68395",
+      "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+      "original_title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+      "url": "https://www.oschina.net/news/504555",
+      "source": "开源中国",
+      "source_id": "oschina",
+      "source_url": "https://www.oschina.net/",
+      "category": "研究",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 16:43:53 +0800",
+      "published_at": "2026-12-25T16:43:53+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。 研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex、...",
+      "original_summary": "BleepingComputer 报道了一种新型攻击手段，套路大致是这样：攻击者集中回复 GitHub 上活跃的 bug 报告，给出一套看似对症的「修复方案」，要求开发者粘贴一行 PowerShell 命令并运行，实际是从攻击者控制的域名拉取并执行恶意载荷。 研究者统计到 36 个账号在 45 个仓库里发了 50 条这样的评论，涉及 OpenAI 的 Codex、...",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "aabec27df43857ab",
+      "title": "OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿",
+      "original_title": "OpenAI七大神秘模型连夜曝光！17个AI办浪漫中式婚礼，还生了个女儿",
+      "url": "https://aiera.com.cn/2026/12/26/other/admin/129553/openai%e4%b8%83%e5%a4%a7%e7%a5%9e%e7%a7%98%e6%a8%a1%e5%9e%8b%e8%bf%9e%e5%a4%9c%e6%9b%9d%e5%85%89%ef%bc%8117%e4%b8%aaai%e5%8a%9e%e6%b5%aa%e6%bc%ab%e4%b8%ad%e5%bc%8f%e5%a9%9a%e7%a4%bc%ef%bc%8c%e8%bf%98",
+      "source": "新智元",
+      "source_id": "aiera",
+      "source_url": "https://www.aiera.com.cn/",
+      "category": "研究",
+      "tags": [],
+      "published": "Sat, 26 Dec 2026 00:04:50 +0000",
+      "published_at": "2026-12-26T08:04:50+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "刚刚，OpenAI七个内部模型曝光了。 在圣诞前夜，OpenAI更新了11月的《研究加速报告》。",
+      "original_summary": "刚刚，OpenAI七个内部模型曝光了。 在圣诞前夜，OpenAI更新了11月的《研究加速报告》。",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "21bf1e0bf75eba6d",
+      "title": "openJiuwen CUA Memory 携手 DeepSeek 登顶 OSWorld 2.1 全球榜单",
+      "original_title": "openJiuwen CUA Memory 携手 DeepSeek 登顶 OSWorld 2.1 全球榜单",
+      "url": "https://blog.csdn.net/csdnnews/article/details/173052745",
+      "source": "CSDN",
+      "source_id": "csdn",
+      "source_url": "https://www.csdn.net/",
+      "category": "AI 模型",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 14:26:11 +0800",
+      "published_at": "2026-12-25T14:26:11+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "openJiuwen CUA Memory 以低成本的 DeepSeek V4.1 Flash 为底座，在 108 项任务中取得 47.22% 的端到端成功率，位列 OSWorld 2.1 全球榜单第一，领先第二名 2.78 个百分点。在这一评测口径下，榜单第二至第五名均采用 Claude Opus 系列模型。OSWorld 2.1 是全球评测电脑使用智能体（Computer Use Agent，CUA）多模态长程任务能力的主流榜单之一",
+      "original_summary": "openJiuwen CUA Memory 以低成本的 DeepSeek V4.1 Flash 为底座，在 108 项任务中取得 47.22% 的端到端成功率，位列 OSWorld 2.1 全球榜单第一，领先第二名 2.78 个百分点。在这一评测口径下，榜单第二至第五名均采用 Claude Opus 系列模型。OSWorld 2.1 是全球评测电脑使用智能体（Computer Use Agent，CUA）多模态长程任务能力的主流榜单之一",
+      "localized": false,
+      "stale": false
+    },
+    {
+      "id": "30a8085e3d72e1e4",
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "original_title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "url": "https://sspai.com/post/121353",
+      "source": "少数派",
+      "source_id": "sspai",
+      "source_url": "https://sspai.com/",
+      "category": "开发工具",
+      "tags": [],
+      "published": "Fri, 25 Dec 2026 15:00:00 +0800",
+      "published_at": "2026-12-25T15:00:00+08:00",
+      "fetched_at": "2026-12-26T16:00:41.229134+08:00",
+      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
+      "original_summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ... 查看全文",
+      "localized": false,
+      "stale": false
+    }
+  ],
+  "news_generated_at": "2026-12-26T16:00:41.229134+08:00",
+  "news_sources": [
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "url": "https://github.blog/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "huggingface-blog",
+      "name": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "url": "https://openai.com/news/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "techcrunch-ai",
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "wired-ai",
+      "name": "Wired AI",
+      "url": "https://www.wired.com/tag/artificial-intelligence/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "url": "https://arstechnica.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "cncf-blog",
+      "name": "CNCF Blog",
+      "url": "https://www.cncf.io/blog/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "linux-foundation",
+      "name": "Linux Foundation",
+      "url": "https://www.linuxfoundation.org/blog/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "qbitai",
+      "name": "量子位",
+      "url": "https://www.qbitai.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "36kr",
+      "name": "36氪",
+      "url": "https://36kr.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "infoq-cn",
+      "name": "InfoQ 中文",
+      "url": "https://www.infoq.cn/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体",
+      "url": "https://www.tmtpost.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "ifanr",
+      "name": "爱范儿",
+      "url": "https://www.ifanr.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "leiphone",
+      "name": "雷锋网",
+      "url": "https://www.leiphone.com/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "arxiv-ai",
+      "name": "arXiv AI / ML / NLP",
+      "url": "https://arxiv.org/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "geekpark",
+      "name": "极客公园",
+      "url": "https://www.geekpark.net/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "oschina",
+      "name": "开源中国",
+      "url": "https://www.oschina.net/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "aiera",
+      "name": "新智元",
+      "url": "https://www.aiera.com.cn/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "csdn",
+      "name": "CSDN",
+      "url": "https://www.csdn.net/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "sspai",
+      "name": "少数派",
+      "url": "https://sspai.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "url": "https://www.theverge.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "venturebeat-ai",
+      "name": "VentureBeat AI",
+      "url": "https://venturebeat.com/category/ai/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "mit-tech-review",
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "url": "https://blog.google/technology/ai/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "DeepMind Blog",
+      "url": "https://deepmind.google/blog/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "url": "https://www.ithome.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "cnblogs",
+      "name": "博客园",
+      "url": "https://www.cnblogs.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "landiannews",
+      "name": "蓝点网",
+      "url": "https://www.landiannews.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "segmentfault",
+      "name": "SegmentFault",
+      "url": "https://segmentfault.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "v2ex",
+      "name": "V2EX",
+      "url": "https://www.v2ex.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "solidot",
+      "name": "Solidot",
+      "url": "https://www.solidot.org/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "freebuf",
+      "name": "FreeBuf",
+      "url": "https://www.freebuf.com/",
+      "status": "error",
+      "last_success_at": null
+    },
+    {
+      "id": "apple-ml",
+      "name": "Apple Machine Learning",
+      "url": "https://machinelearning.apple.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "openai-blog",
+      "name": "OpenAI Blog",
+      "url": "https://openai.com/blog/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "36kr-article",
+      "name": "36氪 文章",
+      "url": "https://36kr.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    },
+    {
+      "id": "36kr-newsflash",
+      "name": "36氪 快讯",
+      "url": "https://36kr.com/",
+      "status": "ok",
+      "last_success_at": "2026-12-26T16:00:41.229134+08:00"
+    }
+  ]
+}

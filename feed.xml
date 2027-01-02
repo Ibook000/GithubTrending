@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>GitHub 趋势雷达</title>
+    <link>https://Ibook000.github.io/GithubTrending/</link>
+    <description>每日 GitHub Trending 中文技术榜单</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 02 Jan 2027 16:47:43 +0800</lastBuildDate>
+    <atom:link href="https://Ibook000.github.io/GithubTrending/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>#1 physicsdolphin/nv-uefi-unlocker</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <guid isPermaLink="false">2027-01-02:physicsdolphin/nv-uefi-unlocker</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>这是一个用 Rust 编写的 UEFI 预驱动解锁工具，能在显卡驱动加载前通过 SEC2 清理、FWSEC/WPR2、签名引导器以及任意 PLM 攻击的 falcgen 载荷等链路绕过 NVIDIA GPU 的安全限制，解锁软 Strap、Resizable BAR 与 GPC/TPC 等特性，适用于 Windows、Linux、黑苹果及所有 EFI 可引导系统，并已在 RTX 20、30、40 及 GTX 16 系列显卡上完成验证。｜Rust｜10,124 Stars</description>
+    </item>
+    <item>
+      <title>#2 mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">2027-01-02:mattpocock/skills</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>该项目是一个面向 AI 工程师的技能集合，内容来自作者个人的 .agents 目录，提供可直接使用的代理能力。｜Shell｜365,318 Stars</description>
+    </item>
+    <item>
+      <title>#3 firecrawl/firecrawl</title>
+      <link>https://github.com/firecrawl/firecrawl</link>
+      <guid isPermaLink="false">2027-01-02:firecrawl/firecrawl</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>Firecrawl 是一个面向智能体的知识基础设施，用于把智能体接入网页，以及名为 Alexandria 的资料库，从而为其提供外部知识来源。｜TypeScript｜228,685 Stars</description>
+    </item>
+    <item>
+      <title>#4 t8y2/motty</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="false">2027-01-02:t8y2/motty</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>t8y2/motty 是一个基于 Go 的桌面应用，在 Viva 平台上以原生窗口提供 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP，并可通过 Docker 在浏览器中运行。｜Go｜7,137 Stars</description>
+    </item>
+    <item>
+      <title>#5 AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid isPermaLink="false">2027-01-02:AlexsJones/llmfit</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>该工具支持数百种模型与提供商，通过单条命令即可检测当前硬件能运行哪些大语言模型。｜Rust｜42,602 Stars</description>
+    </item>
+    <item>
+      <title>#6 OpenBMB/MiniCPM-o</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">2027-01-02:OpenBMB/MiniCPM-o</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>MiniCPM-o 是一个能够实时处理视觉、听觉输入并进行语音输出的端到端多模态大模型。｜Python｜28,453 Stars</description>
+    </item>
+    <item>
+      <title>#7 KeygraphHQ/shannon</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid isPermaLink="false">2027-01-02:KeygraphHQ/shannon</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>Shannon 是一个面向 Web 应用和 API 的 AI 渗透测试工具，它分析源码以识别攻击向量，并执行真实利用来证明相关漏洞会在生产环境前被利用。｜TypeScript｜56,598 Stars</description>
+    </item>
+    <item>
+      <title>#8 soxoj/maigret</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid isPermaLink="false">2027-01-02:soxoj/maigret</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>soxoj/maigret 的核心功能是自动从约 30,000 个网站获取并归纳以用户名为标识的人物资料，形成一份完整的档案，用于对目标人物进行信息搜集。｜Python｜43,989 Stars</description>
+    </item>
+    <item>
+      <title>#9 google/osv-scanner</title>
+      <link>https://github.com/google/osv-scanner</link>
+      <guid isPermaLink="false">2027-01-02:google/osv-scanner</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>google/osv-scanner 是一个用 Go 编写的漏洞扫描工具，基于 osv.dev 提供的数据检测代码中的已知漏洞。｜Go｜12,760 Stars</description>
+    </item>
+    <item>
+      <title>#10 LadybirdBrowser/ladybird</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <guid isPermaLink="false">2027-01-02:LadybirdBrowser/ladybird</guid>
+      <pubDate>Sat, 02 Jan 2027 16:47:43 +0800</pubDate>
+      <description>Ladybird 是一个不依赖现有浏览器引擎、从零独立开发的开源网页浏览器项目。｜Rust｜73,729 Stars</description>
+    </item>
+  </channel>
+</rss>
